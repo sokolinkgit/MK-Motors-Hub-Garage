@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MikeMotors[MM] | New, Locally Used &amp; Imported Cars — Nairobi, Kenya</title>
-  <meta name="description" content="MikeMotors[MM] in Nairobi, Kenya — New, locally used and imported vehicles, with import finance and insurance partner options. Call/WhatsApp 0729425345." />
+  <title>Tyrell Automotive | Imports, Locally Used Cars &amp; Showrooms — Nairobi, Kenya</title>
+  <meta name="description" content="Tyrell Automotive — Strictly in the business of delivering dreams. Direct vehicle imports, locally used cars, and registered partner showrooms across Kenya. Call/WhatsApp 0113286668 or email TyrellAutomotiveKe@gmail.com." />
+  <link rel="icon" type="image/png" href="assets/images/tyrell-favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -12,28 +13,41 @@
 </head>
 <body>
 
-  <!-- Continuous Vertical Scroll Progress Indicator -->
+  <!-- Scroll Progress Indicator -->
   <div class="scroll-progress-track" aria-hidden="true">
     <div class="scroll-progress-bar" id="scrollProgressBar"></div>
   </div>
 
-  <!-- Top Contact Bar -->
+  <!-- Top Utility Strip: Contacts + Prominent Instagram Link at Top of Website -->
   <div class="top-strip">
     <div class="container top-strip-inner">
       <div class="top-strip-left">
-        <span class="strip-item">
+        <span class="strip-item top-strip-loc-desktop">
           <span class="strip-dot"></span>
-          <strong>Nairobi, Kenya</strong> • Car Dealer
+          <strong>Nairobi, Kenya</strong> • Tyrell Automotive
         </span>
-        <a href="tel:0729425345" class="strip-item">
-          ☎ <strong>0729 425 345</strong>
+        <a href="tel:0113286668" class="strip-item">
+          ☎ <strong>0113286668</strong>
+        </a>
+        <a href="mailto:TyrellAutomotiveKe@gmail.com" class="strip-item top-strip-email-desktop">
+          ✉ TyrellAutomotiveKe@gmail.com
         </a>
       </div>
       <div class="top-strip-right">
-        <a href="tel:0729425345" class="strip-item">
-          ☎ Call or WhatsApp: 0729 425 345
+        <a
+          href="https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="strip-ig-link"
+          aria-label="Follow Tyrell Automotive on Instagram"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span>@tyrell_automotive</span>
         </a>
-        <span class="strip-item">New • Locally Used • Imported Vehicles</span>
       </div>
     </div>
   </div>
@@ -41,78 +55,92 @@
   <!-- Sticky Navigation Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#home" class="brand-logo" aria-label="MikeMotors[MM] Home">
-        <div class="brand-emblem">MM</div>
-        <div class="brand-copy">
-          <span class="brand-title">MikeMotors[MM]<em></em></span>
-          <span class="brand-sub">Nairobi, Kenya • New • Locally Used • Imports</span>
-        </div>
+      <a href="#home" class="brand-logo" aria-label="Tyrell Automotive Home">
+        <img
+          src="assets/images/tyrell-logo-dark.png"
+          alt="Tyrell Automotive"
+          class="brand-logo-img"
+        />
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#cars" class="nav-link">Cars</a>
-        <a href="#about" class="nav-link">About Us</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#import" class="nav-link" data-nav="import" data-switch-tab="import">Import</a>
+        <a href="#locally-used" class="nav-link" data-nav="local" data-switch-tab="local">Locally Used</a>
+        <a href="#showrooms" class="nav-link" data-nav="showrooms" data-switch-tab="showrooms">Showrooms</a>
+        <a href="#about" class="nav-link" data-nav="about">About Us</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
       </nav>
 
       <div class="header-cta-group">
-        <button type="button" class="btn btn-outline btn-sm" onclick="window.switchCarPortal('sell', true)">
-          Sell Car
-        </button>
-        <a href="tel:0729425345" class="btn btn-orange btn-sm">
-          Call 0729 425 345
+        <a
+          href="https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header-ig-btn"
+          title="Follow @tyrell_automotive on Instagram"
+          aria-label="Tyrell Automotive Instagram"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a href="tel:0113286668" class="btn btn-gold btn-sm">
+          Call 0113286668
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Continuous-Scroll Section Bar (Minimized Pills) -->
+  <!-- Mobile Sticky Quick-Jump Bar -->
   <nav class="mobile-section-bar" aria-label="Mobile Section Quick Jump">
-    <a href="#home" class="mobile-nav-pill active">Home</a>
-    <a href="#cars" class="mobile-nav-pill">Cars</a>
-    <a href="#about" class="mobile-nav-pill">About</a>
-    <a href="#contact" class="mobile-nav-pill">Contact</a>
+    <a href="#home" class="mobile-nav-pill active" data-nav="home">Home</a>
+    <a href="#import" class="mobile-nav-pill" data-nav="import" data-switch-tab="import">Import</a>
+    <a href="#locally-used" class="mobile-nav-pill" data-nav="local" data-switch-tab="local">Locally Used</a>
+    <a href="#showrooms" class="mobile-nav-pill" data-nav="showrooms" data-switch-tab="showrooms">Showrooms</a>
+    <a href="#about" class="mobile-nav-pill" data-nav="about">About</a>
+    <a href="#contact" class="mobile-nav-pill" data-nav="contact">Contact</a>
   </nav>
 
   <main>
     <!-- =====================================================================
-         PAGE 1: HOME — HIGH CONVERSION HERO + 2-SECOND MINIMIZED SLIDESHOW WINDOW
+         HERO SECTION + 2-SECOND MINIMIZED LIVE SHOWCASE WINDOW
          ===================================================================== -->
     <section id="home" class="hero-section">
       <div class="container hero-grid">
-        <!-- Left Column: High-Conversion Pitch & Quick Search -->
         <div class="hero-copy-col">
           <div class="hero-eyebrow">
             <span class="pulse-dot"></span>
-            Nairobi Car Dealer • New, Locally Used &amp; Imports
+            Tyrell Automotive • Nairobi, Kenya
           </div>
 
           <h1 class="hero-title">
-            New, Locally Used &amp; Imported <span class="accent-orange">Cars in Kenya.</span>
+            Strictly in the Business of <span class="accent-gold">Delivering Dreams.</span>
           </h1>
 
           <p class="hero-lead">
-            Explore new, locally used and imported vehicles through MikeMotors[MM], with import finance and insurance options from our provider partners.
+            Import your exact dream vehicle directly with Tyrell Automotive, browse locally used cars, or explore registered partner showrooms across Kenya selling on our commission platform.
           </p>
 
           <div class="hero-cta-row">
-            <a href="#cars" class="btn btn-orange" onclick="window.switchCarPortal('buy', false)">
-              Browse Clean Cars →
-            </a>
-            <button type="button" class="btn btn-white-outline" onclick="window.switchCarPortal('sell', true)">
-              Sell Your Car
+            <button type="button" class="btn btn-gold" data-switch-tab="import">
+              Import with Tyrell →
             </button>
-            <a href="#cars" class="btn btn-white-outline">
-              Explore Our Cars
-            </a>
+            <button type="button" class="btn btn-white-outline" data-switch-tab="local">
+              Locally Used Cars
+            </button>
+            <button type="button" class="btn btn-white-outline" data-switch-tab="showrooms">
+              Explore Showrooms
+            </button>
           </div>
 
-          <!-- Instant High-Conversion Car Finder -->
+          <!-- Instant Quick Stock Finder (Jumps to Locally Used Cars tab) -->
           <form class="hero-quick-search" id="heroQuickSearchForm">
             <div class="quick-search-label">
-              <span>Quick Stock Finder • Nairobi</span>
-              <span style="color:var(--orange)">Instant Filter</span>
+              <span>Quick Stock Finder • Locally Used</span>
+              <span style="color:var(--gold-ink)">Instant Filter</span>
             </div>
             <div class="quick-search-row">
               <select id="heroMakeSelect" class="compact-select" aria-label="Select Make">
@@ -134,79 +162,83 @@
                 <option value="2_5M_4M">KES 2.5M – 4.0M</option>
                 <option value="ABOVE_4M">Above KES 4.0M</option>
               </select>
-              <button type="submit" class="btn btn-blue btn-sm">Find Unit</button>
+              <button type="submit" class="btn btn-navy btn-sm">Find Unit</button>
             </div>
           </form>
 
-          <!-- Key Trust Metrics with Animated Counters -->
+          <!-- Key Pillars / Trust Chips -->
           <div class="hero-stats">
             <div class="stat-chip">
-              <div class="stat-num"><strong data-count-to="120">120</strong><span>-Pt</span></div>
-              <div class="stat-label">Lift &amp; OBD Check</div>
+              <div class="stat-num">Direct<span>+</span></div>
+              <div class="stat-label">Japan · UK · UAE Imports</div>
             </div>
             <div class="stat-chip">
-              <div class="stat-num">Import<span>+</span></div>
-              <div class="stat-label">Finance &amp; Insurance Partners</div>
+              <div class="stat-num"><strong data-count-to="12">12</strong><span>+</span></div>
+              <div class="stat-label">Locally Used Units</div>
             </div>
             <div class="stat-chip">
-              <div class="stat-num">Same<span>-Day</span></div>
-              <div class="stat-label">TIMS Transfer</div>
+              <div class="stat-num"><strong data-count-to="6">6</strong><span> Yards</span></div>
+              <div class="stat-label">Partner Showrooms</div>
             </div>
             <div class="stat-chip">
               <div class="stat-num"><strong data-count-to="47">47</strong><span> Cty</span></div>
-              <div class="stat-label">Kenya Carrier Delivery</div>
+              <div class="stat-label">Kenya-Wide Delivery</div>
             </div>
           </div>
         </div>
 
-        <!-- Right Column: MINIMIZED LIVE WINDOW SLIDESHOW (2-SECOND REFRESH RATE) -->
+        <!-- Minimized Live Showcase Window (2-Second Refresh Cycle) -->
         <div class="mini-window-wrap">
-          <div class="mini-window" id="heroMiniWindow" role="region" aria-label="Live Units and Happy Clients 2-Second Slideshow Window">
+          <div class="mini-window" id="heroMiniWindow" role="region" aria-label="Tyrell Automotive Showcase Slideshow">
             <div class="mini-window-bar">
               <div class="window-dots" aria-hidden="true">
-                <span class="w-dot orange"></span>
-                <span class="w-dot blue"></span>
+                <span class="w-dot gold"></span>
+                <span class="w-dot slate"></span>
                 <span class="w-dot white"></span>
               </div>
               <div class="window-title-pill">
                 <span class="pulse-dot" style="width:6px;height:6px"></span>
-                Units &amp; Clients • 2s
+                Tyrell Live • 2s
               </div>
               <div class="window-actions">
                 <button type="button" class="win-ctrl-btn" id="miniPrevBtn" aria-label="Previous slide">‹</button>
                 <button type="button" class="win-ctrl-btn" id="miniNextBtn" aria-label="Next slide">›</button>
-                <button type="button" class="win-ctrl-btn" id="miniPauseBtn" title="Pause or resume 2-second slideshow">Pause</button>
+                <button type="button" class="win-ctrl-btn" id="miniPauseBtn" title="Pause or resume slideshow">Pause</button>
                 <button type="button" class="win-ctrl-btn" id="miniPipBtn" title="Float mini-window while scrolling">Float</button>
               </div>
             </div>
 
-            <!-- Synchronized 2.0-Second Refresh Bar -->
             <div class="mini-progress-track">
               <div class="mini-progress-fill animating" id="miniProgressFill"></div>
             </div>
 
-            <div class="mini-stage">
+            <div class="mini-stage" id="miniStage" style="background:linear-gradient(180deg, #2f4950 0%, #7c959e 52%, #1d2326 100%)">
               <img
                 id="miniSlideImg"
-                class="mini-slide-img"
-                src="assets/images/client-handover-1.jpg"
-                alt="Happy Kenyan clients receiving car keys at MikeMotors[MM] Nairobi"
+                class="mini-slide-img fit-contain"
+                src="assets/images/Tyrell Automotive Range Rover Advertisement.png"
+                alt="Tyrell Automotive — Strictly in the Business of Delivering Dreams"
               />
-              <div class="mini-badge-top">
-                <span class="slide-type-pill" id="miniSlideType">HAPPY CLIENT</span>
-                <span class="slide-subtag" id="miniSlideSubtag">Key Handover • Nairobi Yard</span>
+              <div class="mini-badge-top hidden" id="miniBadgeTop">
+                <span class="slide-type-pill" id="miniSlideType">TYRELL AUTOMOTIVE</span>
+                <span class="slide-subtag" id="miniSlideSubtag">Strictly Delivering Dreams</span>
               </div>
               <span class="slide-counter-pill" id="miniSlideCounter">01 / 08</span>
             </div>
 
             <div class="mini-caption-box">
-              <div class="mini-caption-title" id="miniSlideTitle">Mr. &amp; Mrs. Kamau — Clean Mazda CX-5</div>
-              <div class="mini-caption-sub" id="miniSlideCaption">Full OBD inspection &amp; same-day NTSA TIMS transfer completed in Nairobi.</div>
+              <div class="mini-caption-title" id="miniSlideTitle">Range Rover — Signature Direct Import</div>
+              <div class="mini-caption-sub" id="miniSlideCaption">Bespoke vehicle sourcing from UK, UAE &amp; Japan straight to Nairobi.</div>
             </div>
 
             <div class="mini-footer">
               <div class="mini-dots" id="miniSlideDots"></div>
-              <a href="https://wa.me/254729425345?text=Hello%20MikeMotors%5BMM%5D%20Nairobi%2C%20I%20saw%20your%20live%20units%20%26%20handovers%20and%20would%20like%20to%20inquire." target="_blank" rel="noopener" class="mini-live-note">
+              <a
+                href="https://wa.me/254113286668?text=Hello%20Tyrell%20Automotive%2C%20I%20saw%20your%20live%20showcase%20and%20would%20like%20to%20inquire."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mini-live-note"
+              >
                 Ask on WhatsApp →
               </a>
             </div>
@@ -216,49 +248,249 @@
     </section>
 
     <!-- =====================================================================
-         PAGE 2: CARS — BUY [DEFAULT] / SELL WITH MK MOTORS TOGGLE + FULL FILTERS
+         MARKETPLACE SECTION WITH 3 TOGGLE SECTIONS:
+         1. Import with Tyrell Automotive
+         2. Locally Used Cars
+         3. Showrooms
          ===================================================================== -->
     <section id="cars" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="eyebrow">01 • Car Dealership — Nairobi</div>
-            <h2 class="section-title">Locally Used Cars — Buy or Sell With Confidence</h2>
-            <p class="section-sub">Filter by make, body type, fuel, drivetrain, or budget—and request a direct quotation on WhatsApp in one tap.</p>
-          </div>
-
-          <!-- BUY [DEFAULT] / SELL WITH MK MOTORS TOGGLE -->
-          <div class="mode-toggle-shell" role="tablist" aria-label="Buy or Sell Car Toggle">
-            <button
-              type="button"
-              role="tab"
-              aria-selected="true"
-              id="modeBuyBtn"
-              class="mode-toggle-btn active"
-            >
-              Buy a Car <span class="default-tag">Default</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected="false"
-              id="modeSellBtn"
-              class="mode-toggle-btn"
-            >
-              Sell Your Car
-            </button>
+            <div class="eyebrow">01 • Tyrell Automotive Marketplace</div>
+            <h2 class="section-title" id="marketplaceHeading">Import with Tyrell Automotive</h2>
+            <p class="section-sub" id="marketplaceSub">
+              Switch between direct vehicle imports, locally used units, and our registered partner showroom network across Kenya.
+            </p>
           </div>
         </div>
 
-        <!-- PANEL A: BUY LOCALLY USED CARS [DEFAULT ACTIVE] -->
-        <div id="buyCarsPanel">
-          <div class="filter-panel reveal">
-            <div class="filter-top-row">
-              <div class="body-pills stock-categories" aria-label="Vehicle categories">
-                <a class="chip-btn active" href="#cars">Locally Used</a>
-                <a class="chip-btn" href="https://wa.me/254729425345?text=Hello%20MikeMotors%5BMM%5D%2C%20I%27m%20interested%20in%20new%20vehicles." target="_blank" rel="noopener">New</a>
-                <a class="chip-btn" href="https://wa.me/254729425345?text=Hello%20MikeMotors%5BMM%5D%2C%20I%27m%20interested%20in%20import%20vehicles." target="_blank" rel="noopener">Import with MM</a>
+        <!-- 3-SEGMENT TOGGLE BAR -->
+        <div class="portal-toggle-shell" role="tablist" aria-label="Tyrell Automotive Services">
+          <button
+            type="button"
+            role="tab"
+            id="tabImportBtn"
+            aria-selected="true"
+            aria-controls="panelImport"
+            class="portal-toggle-btn active"
+            data-tab="import"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 16l20-5-2-4-8 2-4-4-2 1 2 4-4 1-2-2-1 1 2 4z"></path>
+              <path d="M2 20h20"></path>
+            </svg>
+            <span>Import with Tyrell Automotive</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tabLocalBtn"
+            aria-selected="false"
+            aria-controls="panelLocal"
+            class="portal-toggle-btn"
+            data-tab="local"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"></path>
+              <circle cx="7.5" cy="17.5" r="1.5"></circle>
+              <circle cx="16.5" cy="17.5" r="1.5"></circle>
+            </svg>
+            <span>Locally Used Cars</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tabShowroomsBtn"
+            aria-selected="false"
+            aria-controls="panelShowrooms"
+            class="portal-toggle-btn"
+            data-tab="showrooms"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10l9-6 9 6v10H3V10z"></path>
+              <path d="M9 20v-6h6v6"></path>
+            </svg>
+            <span>Showrooms</span>
+          </button>
+        </div>
+
+        <!-- ================================================================
+             TOGGLE PANEL 1: IMPORT WITH TYRELL AUTOMOTIVE
+             ================================================================ -->
+        <div id="panelImport" class="portal-panel" role="tabpanel" aria-labelledby="tabImportBtn">
+          <!-- Feature Ad Banner using the user's Range Rover Advertisement PNG -->
+          <div class="import-hero-card">
+            <div>
+              <div class="eyebrow">Direct Sourcing &amp; Clearing</div>
+              <h3 class="import-hero-title">We Import Your Dream Vehicle — From Sourcing to Nairobi Keys.</h3>
+              <p class="import-hero-copy">
+                Tell Tyrell Automotive the exact make, model, trim, colour, and budget you want. We source directly from trusted markets, coordinate pre-export checks, shipping, KRA duty clearing, and NTSA registration — with import finance and insurance partner options available.
+              </p>
+              <div class="import-market-pills">
+                <span class="market-pill">Japan</span>
+                <span class="market-pill">United Kingdom</span>
+                <span class="market-pill">UAE / Dubai</span>
+                <span class="market-pill">South Africa</span>
+                <span class="market-pill">Finance &amp; Insurance Partners</span>
               </div>
+              <div style="display:flex;gap:9px;flex-wrap:wrap">
+                <a href="#importRequestSection" class="btn btn-gold btn-sm">Request Custom Import →</a>
+                <a
+                  href="https://wa.me/254113286668?text=Hello%20Tyrell%20Automotive%2C%20I%20would%20like%20to%20import%20a%20vehicle."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-white-outline btn-sm"
+                >
+                  WhatsApp 0113286668
+                </a>
+              </div>
+            </div>
+            <div class="import-ad-frame">
+              <img
+                src="assets/images/Tyrell Automotive Range Rover Advertisement.png"
+                alt="Tyrell Automotive Range Rover — Strictly in the Business of Delivering Dreams"
+              />
+            </div>
+          </div>
+
+          <!-- 4-Step Import Process -->
+          <div class="process-steps-4">
+            <div class="process-step-card">
+              <span class="process-step-num">1</span>
+              <h4>Share Your Spec &amp; Budget</h4>
+              <p>Send us your preferred make, model, year, trim, and target landed budget in KES.</p>
+            </div>
+            <div class="process-step-card">
+              <span class="process-step-num">2</span>
+              <h4>Verified Sourcing</h4>
+              <p>We shortlist clean vehicles with verified condition reports and transparent cost breakdowns.</p>
+            </div>
+            <div class="process-step-card">
+              <span class="process-step-num">3</span>
+              <h4>Shipping &amp; Clearing</h4>
+              <p>We coordinate marine freight, Mombasa port clearing, and applicable KRA duty settlement.</p>
+            </div>
+            <div class="process-step-card">
+              <span class="process-step-num">4</span>
+              <h4>Nairobi Handover</h4>
+              <p>NTSA registration, optional insurance/finance partner wrap-up, and doorstep delivery.</p>
+            </div>
+          </div>
+
+          <!-- Popular Direct-Import Showcase Units -->
+          <div class="sub-block-head">
+            <div>
+              <h3 class="sub-block-title">Popular Direct-Import Requests</h3>
+              <p class="sub-block-sub">Illustrative landed price guides — request a current quote based on auction grade, exchange rate &amp; KRA duty.</p>
+            </div>
+          </div>
+          <div class="imports-grid" id="importsGrid"></div>
+
+          <!-- Custom Import Request Form -->
+          <div class="split-form-panel" id="importRequestSection">
+            <div class="split-info-dark">
+              <div class="eyebrow">Custom Sourcing Desk</div>
+              <h3>Don’t See Your Spec Listed? We’ll Source It For You.</h3>
+              <p>
+                Whether it’s a luxury Range Rover, Japanese hybrid, commercial pickup, or executive European sedan, our team prepares an itemized landed quotation before you commit.
+              </p>
+              <div class="dark-step-list">
+                <div class="dark-step-item">
+                  <span class="step-num">✓</span>
+                  <div>
+                    <h4>Transparent Cost Breakdown</h4>
+                    <p>Vehicle cost, shipping, duty, port clearing, and registration itemized upfront.</p>
+                  </div>
+                </div>
+                <div class="dark-step-item">
+                  <span class="step-num">✓</span>
+                  <div>
+                    <h4>Import Finance &amp; Insurance Options</h4>
+                    <p>Connect with financing and comprehensive insurance partners upon request.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="partner-desk-note">
+                <span>Direct Import Desk — Tyrell Automotive</span>
+                <span>Phone / WhatsApp: <a href="tel:0113286668">0113286668</a></span>
+                <span>Email: <a href="mailto:TyrellAutomotiveKe@gmail.com">TyrellAutomotiveKe@gmail.com</a></span>
+              </div>
+            </div>
+
+            <div class="form-card-light">
+              <h4 style="font-size:1.06rem;font-weight:900;color:var(--navy-deep);margin-bottom:12px">
+                Submit a Vehicle Import Request
+              </h4>
+              <form id="importRequestForm" class="form-grid-2">
+                <div class="form-field">
+                  <label for="impName">Your Name</label>
+                  <input id="impName" type="text" class="compact-input" placeholder="e.g. Brian Mwangi" required />
+                </div>
+                <div class="form-field">
+                  <label for="impPhone">Phone / WhatsApp</label>
+                  <input id="impPhone" type="tel" class="compact-input" placeholder="e.g. 0712 345 678" required />
+                </div>
+                <div class="form-field">
+                  <label for="impEmail">Email Address</label>
+                  <input id="impEmail" type="email" class="compact-input" placeholder="e.g. name@example.com" />
+                </div>
+                <div class="form-field">
+                  <label for="impVehicle">Make &amp; Model</label>
+                  <input id="impVehicle" type="text" class="compact-input" placeholder="e.g. Range Rover Vogue / Prado" required />
+                </div>
+                <div class="form-field">
+                  <label for="impYear">Preferred Year Range</label>
+                  <input id="impYear" type="text" class="compact-input" placeholder="e.g. 2019 – 2022" required />
+                </div>
+                <div class="form-field">
+                  <label for="impMarket">Source Market</label>
+                  <select id="impMarket" class="compact-select">
+                    <option value="Japan">Japan</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="UAE / Dubai">UAE / Dubai</option>
+                    <option value="South Africa">South Africa</option>
+                    <option value="Open — Advise Best Market">Open — Advise Best Market</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="impBudget">Target Budget (KES)</label>
+                  <input id="impBudget" type="text" class="compact-input" placeholder="e.g. 4,500,000" required />
+                </div>
+                <div class="form-field">
+                  <label for="impFinance">Payment Plan</label>
+                  <select id="impFinance" class="compact-select">
+                    <option value="Cash">Cash</option>
+                    <option value="Import Finance Partner">Import Finance Partner</option>
+                    <option value="Undecided / Need Options">Undecided / Need Options</option>
+                  </select>
+                </div>
+                <div class="form-field full">
+                  <label for="impNotes">Preferred Colour, Trim &amp; Notes</label>
+                  <textarea id="impNotes" class="compact-textarea" placeholder="Leather seats, sunroof, mileage target, diesel/petrol/hybrid..."></textarea>
+                </div>
+                <div class="form-field full form-submit-row">
+                  <button type="submit" class="btn btn-gold" style="flex:1">
+                    Send Import Request on WhatsApp →
+                  </button>
+                  <button type="button" class="btn btn-navy" id="impEmailBtn">
+                    Send via Email
+                  </button>
+                </div>
+              </form>
+              <div id="importConfirmBox" class="form-confirm-box hidden" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================================
+             TOGGLE PANEL 2: LOCALLY USED CARS
+             ================================================================ -->
+        <div id="panelLocal" class="portal-panel hidden" role="tabpanel" aria-labelledby="tabLocalBtn">
+          <div class="filter-panel">
+            <div class="filter-top-row">
               <div class="body-pills" id="bodyTypePills" aria-label="Filter by Body Type">
                 <button type="button" class="chip-btn active" data-body="ALL">All Units (12)</button>
                 <button type="button" class="chip-btn" data-body="SUV">SUV / 4x4</button>
@@ -278,7 +510,7 @@
                 type="search"
                 id="filterSearch"
                 class="compact-input"
-                placeholder="Search model, reg (KDK, KCM), feature..."
+                placeholder="Search model, showroom, reg (KDK)..."
                 aria-label="Search cars"
               />
               <select id="filterMake" class="compact-select" aria-label="Filter Make">
@@ -323,187 +555,346 @@
             </div>
           </div>
 
-          <!-- Cars Grid: 3-up on Desktop, STRICT 2 IN ONE ROW on Mobile -->
+          <!-- Cars Grid (3-up desktop, 2-up mobile) -->
           <div class="cars-grid" id="carsGrid"></div>
+
+          <!-- Secondary Sell / Trade-In Callout -->
+          <div class="sell-callout-bar">
+            <div>
+              <h4>Have a Clean Locally Used Car to Sell or Trade In?</h4>
+              <p>Submit your vehicle details to Tyrell Automotive for valuation, listing, or trade-in toward an import or showroom unit.</p>
+            </div>
+            <button type="button" class="btn btn-navy btn-sm" id="openSellModalBtn">
+              Sell / Trade-In Your Car →
+            </button>
+          </div>
         </div>
 
-        <!-- PANEL B: SELL WITH MK MOTORS -->
-        <div id="sellCarsPanel" class="sell-panel hidden">
-          <div>
-            <div class="eyebrow">Sell or Trade-In Hassle-Free</div>
-            <h3 class="section-title" style="font-size:1.5rem">Sell Your Car Through MikeMotors[MM]</h3>
-            <p class="section-sub">Skip endless random calls and unsafe test drives. We inspect, detail, photograph, and market your vehicle to serious verified buyers.</p>
-
-            <div class="sell-steps">
-              <div class="sell-step">
-                <span class="step-num">1</span>
-                <div>
-                  <h4>Free Vehicle Valuation</h4>
-                  <p>15-minute physical or WhatsApp assessment to agree on a strong, realistic market price.</p>
-                </div>
-              </div>
-              <div class="sell-step">
-                <span class="step-num">2</span>
-                <div>
-                  <h4>Yard Display, Detailing &amp; Buyer Screening</h4>
-                  <p>Professional listing, buyer enquiries and viewing coordination.</p>
-                </div>
-              </div>
-              <div class="sell-step">
-                <span class="step-num">3</span>
-                <div>
-                  <h4>Verified Bank Settlement &amp; NTSA TIMS Transfer</h4>
-                  <p>Direct RTGS/M-Pesa payment cleared before instant TIMS ownership transfer.</p>
-                </div>
-              </div>
+        <!-- ================================================================
+             TOGGLE PANEL 3: SHOWROOMS (DIRECTORY + COMMISSION REGISTRATION)
+             ================================================================ -->
+        <div id="panelShowrooms" class="portal-panel hidden" role="tabpanel" aria-labelledby="tabShowroomsBtn">
+          <div class="showrooms-intro-bar">
+            <div>
+              <h3>Explore Registered Partner Showrooms</h3>
+              <p>
+                Browse vehicles across different showrooms partnered with <strong>Tyrell Automotive</strong>. When a customer purchases through our site, we connect buyer and showroom — and the showroom compensates Tyrell Automotive on an agreed commission basis per sale.
+              </p>
             </div>
+            <a href="#registerShowroomSection" class="btn btn-gold btn-sm">
+              Register Your Showroom →
+            </a>
           </div>
 
-          <div class="sell-form-card">
-            <h4 style="font-size:1.05rem;font-weight:800;color:var(--blue-deep);margin-bottom:12px">
-              Submit Your Vehicle for Instant WhatsApp Valuation
-            </h4>
-            <form id="sellCarForm" class="form-grid-2">
-              <div class="form-field">
-                <label for="sellOwnerName">Your Name</label>
-                <input id="sellOwnerName" type="text" class="compact-input" placeholder="e.g. John Kamau" required />
+          <!-- Area Filter Pills & Search -->
+          <div class="showrooms-filter-row">
+            <div class="body-pills" id="showroomAreaPills" aria-label="Filter Showrooms by Area">
+              <button type="button" class="chip-btn active" data-area="ALL">All Areas (6)</button>
+              <button type="button" class="chip-btn" data-area="central">Upper Hill / Central</button>
+              <button type="button" class="chip-btn" data-area="mombasa-road">Mombasa Road</button>
+              <button type="button" class="chip-btn" data-area="westlands">Westlands / Kiambu Rd</button>
+              <button type="button" class="chip-btn" data-area="karen">Karen / Ngong Rd</button>
+              <button type="button" class="chip-btn" data-area="thika-road">Thika Rd / Bypass</button>
+            </div>
+            <input
+              type="search"
+              id="showroomSearch"
+              class="compact-input showrooms-search-box"
+              placeholder="Search showroom name, road or specialty..."
+              aria-label="Search showrooms"
+            />
+          </div>
+
+          <!-- Showrooms Directory Grid (3-up desktop, 2-up mobile) -->
+          <div class="showrooms-grid" id="showroomsGrid"></div>
+          <p class="showroom-disclaimer">
+            * Featured profiles illustrate how registered partner showrooms appear on Tyrell Automotive. Dealerships across Kenya are invited to register below.
+          </p>
+
+          <!-- Register Your Showroom (Commission Partnership) -->
+          <div class="split-form-panel" id="registerShowroomSection">
+            <div class="split-info-dark">
+              <div class="eyebrow">Commission Partner Program</div>
+              <h3>Own a Showroom? Register &amp; Sell Through Tyrell Automotive.</h3>
+              <p>
+                Expand your online reach without extra marketing overhead. We showcase your stock to ready Kenyan buyers, screen inquiries, and only earn an agreed commission when your car sells through our site.
+              </p>
+              <div class="dark-step-list">
+                <div class="dark-step-item">
+                  <span class="step-num">1</span>
+                  <div>
+                    <h4>Register Your Showroom</h4>
+                    <p>Submit your yard name, road location, contact person, and typical stock mix.</p>
+                  </div>
+                </div>
+                <div class="dark-step-item">
+                  <span class="step-num">2</span>
+                  <div>
+                    <h4>List &amp; Feature Your Stock</h4>
+                    <p>Your inventory appears under your Showroom profile and inside Locally Used Cars.</p>
+                  </div>
+                </div>
+                <div class="dark-step-item">
+                  <span class="step-num">3</span>
+                  <div>
+                    <h4>Close Sales &amp; Settle Commission</h4>
+                    <p>Every lead from Tyrell Automotive carries a referral note; agreed commission is paid once a unit sells.</p>
+                  </div>
+                </div>
               </div>
-              <div class="form-field">
-                <label for="sellOwnerPhone">Phone / WhatsApp</label>
-                <input id="sellOwnerPhone" type="tel" class="compact-input" placeholder="e.g. 0712 345 678" required />
+              <div class="partner-desk-note">
+                <span>Showroom Onboarding Desk</span>
+                <span>Call / WhatsApp: <a href="tel:0113286668">0113286668</a></span>
+                <span>Email: <a href="mailto:TyrellAutomotiveKe@gmail.com">TyrellAutomotiveKe@gmail.com</a></span>
               </div>
-              <div class="form-field">
-                <label for="sellCarModel">Make &amp; Model</label>
-                <input id="sellCarModel" type="text" class="compact-input" placeholder="e.g. Mazda Demio / Prado" required />
-              </div>
-              <div class="form-field">
-                <label for="sellRegYear">Year &amp; Reg Series</label>
-                <input id="sellRegYear" type="text" class="compact-input" placeholder="e.g. 2016 • KDG" required />
-              </div>
-              <div class="form-field">
-                <label for="sellAskingPrice">Expected Price (KES)</label>
-                <input id="sellAskingPrice" type="text" class="compact-input" placeholder="e.g. 1,450,000" required />
-              </div>
-              <div class="form-field">
-                <label for="sellOptionType">Preferred Option</label>
-                <select id="sellOptionType" class="compact-select">
-                  <option value="Sell on Consignment (Park & Sell)">Park &amp; Sell (Consignment)</option>
-                  <option value="Instant Cash Buy-Off">Instant Cash Buy-Off</option>
-                  <option value="Trade-In & Top Up">Trade-In for Another Unit</option>
-                </select>
-              </div>
-              <div class="form-field full">
-                <label for="sellConditionNotes">Mileage &amp; Condition Notes</label>
-                <textarea id="sellConditionNotes" class="compact-textarea" placeholder="Mileage in km, service history, clean logbook in your name..."></textarea>
-              </div>
-              <div class="form-field full">
-                <button type="submit" class="btn btn-orange" style="width:100%">
-                  Send Vehicle Details to MikeMotors[MM] WhatsApp →
-                </button>
-              </div>
-            </form>
+            </div>
+
+            <div class="form-card-light">
+              <h4 style="font-size:1.06rem;font-weight:900;color:var(--navy-deep);margin-bottom:12px">
+                Showroom Registration Form
+              </h4>
+              <form id="showroomRegForm" class="form-grid-2">
+                <div class="form-field">
+                  <label for="srName">Showroom / Yard Name</label>
+                  <input id="srName" type="text" class="compact-input" placeholder="e.g. Apex Motors Kenya" required />
+                </div>
+                <div class="form-field">
+                  <label for="srContact">Contact Person &amp; Role</label>
+                  <input id="srContact" type="text" class="compact-input" placeholder="e.g. David Otieno — Manager" required />
+                </div>
+                <div class="form-field">
+                  <label for="srPhone">Phone / WhatsApp</label>
+                  <input id="srPhone" type="tel" class="compact-input" placeholder="e.g. 0722 000 000" required />
+                </div>
+                <div class="form-field">
+                  <label for="srEmail">Email Address</label>
+                  <input id="srEmail" type="email" class="compact-input" placeholder="e.g. sales@youryard.co.ke" required />
+                </div>
+                <div class="form-field">
+                  <label for="srArea">Town / Area</label>
+                  <select id="srArea" class="compact-select">
+                    <option value="Upper Hill / Nairobi Central">Upper Hill / Nairobi Central</option>
+                    <option value="Mombasa Road">Mombasa Road</option>
+                    <option value="Westlands / Kiambu Rd">Westlands / Kiambu Rd</option>
+                    <option value="Karen / Ngong Rd">Karen / Ngong Rd</option>
+                    <option value="Thika Rd / Bypass">Thika Rd / Bypass</option>
+                    <option value="Mombasa">Mombasa</option>
+                    <option value="Nakuru / Rift Valley">Nakuru / Rift Valley</option>
+                    <option value="Kisumu / Western">Kisumu / Western</option>
+                    <option value="Other Location in Kenya">Other Location in Kenya</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="srRoad">Street / Exact Location</label>
+                  <input id="srRoad" type="text" class="compact-input" placeholder="e.g. Ngong Rd near Junction" required />
+                </div>
+                <div class="form-field">
+                  <label for="srStockSize">Typical Stock Size</label>
+                  <select id="srStockSize" class="compact-select">
+                    <option value="5 – 15 Units">5 – 15 Units</option>
+                    <option value="16 – 30 Units">16 – 30 Units</option>
+                    <option value="31 – 60 Units">31 – 60 Units</option>
+                    <option value="60+ Units">60+ Units</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="srSpecialty">Vehicle Focus</label>
+                  <select id="srSpecialty" class="compact-select">
+                    <option value="Locally Used Cars">Locally Used Cars</option>
+                    <option value="Direct Imports">Direct Imports</option>
+                    <option value="Luxury & Executive">Luxury &amp; Executive</option>
+                    <option value="Pickups & 4x4 Utility">Pickups &amp; 4x4 Utility</option>
+                    <option value="Mixed Inventory">Mixed Inventory</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="srCommission">Commission Preference</label>
+                  <select id="srCommission" class="compact-select">
+                    <option value="Percentage per Completed Sale">Percentage per Completed Sale</option>
+                    <option value="Fixed Fee per Unit Sold">Fixed Fee per Unit Sold</option>
+                    <option value="Discuss Terms with Tyrell Automotive">Discuss Terms with Tyrell Automotive</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="srSocial">Instagram / Website (Optional)</label>
+                  <input id="srSocial" type="text" class="compact-input" placeholder="e.g. @yourshowroom" />
+                </div>
+                <div class="form-field full">
+                  <label for="srNotes">Featured Units / Additional Notes</label>
+                  <textarea id="srNotes" class="compact-textarea" placeholder="Share a few sample units currently in stock or preferred onboarding times..."></textarea>
+                </div>
+                <div class="form-field full form-submit-row">
+                  <button type="submit" class="btn btn-gold" style="flex:1">
+                    Register via WhatsApp (0113286668) →
+                  </button>
+                  <button type="button" class="btn btn-navy" id="srEmailBtn">
+                    Register via Email
+                  </button>
+                </div>
+              </form>
+              <div id="showroomConfirmBox" class="form-confirm-box hidden" role="status" aria-live="polite"></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         PAGE 4: ABOUT US — SHORT, DIRECT, FACTUAL EXPLANATION OF WHAT WE DO
+         ABOUT US — TYRELL AUTOMOTIVE
          ===================================================================== -->
-    <section id="about" class="section section-alt">
+    <section id="about" class="section">
       <div class="container">
         <div class="about-box reveal">
           <div>
-            <div class="eyebrow">04 • About MikeMotors[MM]</div>
-            <h2 class="section-title">Your Car Dealer in Nairobi, Kenya</h2>
+            <img
+              src="assets/images/tyrell-logo-gold.png"
+              alt="Tyrell Automotive"
+              class="about-logo-img"
+            />
+            <div class="eyebrow">02 • About Tyrell Automotive</div>
+            <h2 class="section-title">Strictly in the Business of Delivering Dreams.</h2>
             <p class="about-lead-copy">
-              MikeMotors[MM] is a Nairobi car dealership offering new, locally used and imported vehicles. We also connect customers with import finance and insurance provider partners.
+              Tyrell Automotive connects Kenyan motorists with their ideal vehicles — through direct international imports, curated locally used cars, and a growing network of registered partner showrooms selling through our platform.
             </p>
 
             <div class="pillars-grid">
               <div class="pillar-card">
-                <h4>1. Locally Used Cars</h4>
-                <p>Browse quality locally used cars selected for customers in Kenya.</p>
+                <h4>1. Direct Imports</h4>
+                <p>Bespoke vehicle sourcing from Japan, UK, UAE, and South Africa with transparent clearing and delivery support.</p>
               </div>
               <div class="pillar-card">
-                <h4>2. Imported Vehicles</h4>
-                <p>We source new and imported vehicles to match your needs. Ask about our import process.</p>
+                <h4>2. Locally Used Cars</h4>
+                <p>Clean, Kenyan-registered units ready for inspection, financing coordination, and smooth ownership transfer.</p>
               </div>
               <div class="pillar-card">
-                <h4>3. Finance &amp; Insurance Partners</h4>
-                <p>Import finance and insurance options are available through our provider partners. Contact us for details.</p>
+                <h4>3. Partner Showrooms</h4>
+                <p>Showrooms register their yards on Tyrell Automotive and close extra sales through our site on a commission basis.</p>
               </div>
             </div>
           </div>
 
           <div class="about-visual-collage">
-            <img src="assets/images/client-handover-2.jpg" alt="Client car key handover at MikeMotors[MM] yard in Kenya" loading="lazy" />
-            <img src="assets/images/car-prado.jpg" alt="Vehicle available from MikeMotors[MM]" loading="lazy" />
-            <img src="assets/images/car-harrier.jpg" alt="Vehicle available from MikeMotors[MM]" loading="lazy" />
-            <img src="assets/images/client-handover-3.jpg" alt="Happy Kenyan car buyer holding keys" loading="lazy" />
+            <img src="assets/images/import-rangerover.jpg" alt="Black Range Rover sourced via Tyrell Automotive" loading="lazy" />
+            <img src="assets/images/car-harrier.jpg" alt="Toyota Harrier at partner showroom in Nairobi" loading="lazy" />
+            <img src="assets/images/car-c200.jpg" alt="Mercedes-Benz C200 executive sedan" loading="lazy" />
+            <img src="assets/images/car-prado.jpg" alt="Toyota Land Cruiser Prado available locally" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         CONTACTS PAGE — NAIROBI, KENYA • 0729425345
+         CONTACTS SECTION — 0113286668 • TyrellAutomotiveKe@gmail.com • INSTAGRAM
          ===================================================================== -->
     <section id="contact" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="eyebrow">06 • Visit or Reach Us</div>
-            <h2 class="section-title">Contact MikeMotors[MM] — Nairobi</h2>
-            <p class="section-sub">Call or WhatsApp us about our vehicle sales, imports, finance and insurance partner options in Nairobi, Kenya.</p>
+            <div class="eyebrow">03 • Reach Tyrell Automotive</div>
+            <h2 class="section-title">Contact Us — Nairobi, Kenya</h2>
+            <p class="section-sub">
+              Reach out to request an import quote, book a locally used viewing, or register your showroom as a commission partner.
+            </p>
           </div>
         </div>
 
         <div class="contact-layout reveal">
-          <!-- Direct Contact Cards -->
           <div class="contact-cards-stack">
+            <!-- Phone / WhatsApp -->
             <div class="contact-info-card">
               <div class="contact-info-left">
                 <div class="c-icon-box">☎</div>
                 <div>
                   <div class="c-label">Call or WhatsApp Direct</div>
-                  <a href="tel:0729425345" class="c-value">0729425345</a>
+                  <a href="tel:0113286668" class="c-value">0113286668</a>
                 </div>
               </div>
-              <div style="display:flex;gap:6px">
-                <button type="button" class="btn btn-outline btn-sm" data-copy-text="0729425345">Copy</button>
-                <a href="https://wa.me/254729425345?text=Hello%20MikeMotors%5BMM%5D%20Nairobi%2C%20I%20would%20like%20assistance." target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+              <div class="c-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-copy-text="0113286668">Copy</button>
+                <a
+                  href="https://wa.me/254113286668?text=Hello%20Tyrell%20Automotive%2C%20I%20would%20like%20assistance."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm"
+                >WhatsApp</a>
               </div>
             </div>
 
+            <!-- Email -->
+            <div class="contact-info-card">
+              <div class="contact-info-left">
+                <div class="c-icon-box">✉</div>
+                <div>
+                  <div class="c-label">Email Address</div>
+                  <a href="mailto:TyrellAutomotiveKe@gmail.com" class="c-value">TyrellAutomotiveKe@gmail.com</a>
+                </div>
               </div>
-              <a class="btn btn-outline btn-sm" href="https://wa.me/254729425345" target="_blank" rel="noopener">Message</a>
+              <div class="c-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-copy-text="TyrellAutomotiveKe@gmail.com">Copy</button>
+                <a href="mailto:TyrellAutomotiveKe@gmail.com" class="btn btn-navy btn-sm">Email</a>
+              </div>
             </div>
 
+            <!-- Instagram -->
+            <div class="contact-info-card">
+              <div class="contact-info-left">
+                <div class="c-icon-box ig">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <circle cx="12" cy="12" r="4.2"></circle>
+                    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-label">Instagram</div>
+                  <a
+                    href="https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="c-value"
+                  >@tyrell_automotive</a>
+                </div>
+              </div>
+              <div class="c-actions">
+                <a
+                  href="https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ig btn-sm"
+                >Follow →</a>
+              </div>
+            </div>
+
+            <!-- Location -->
             <div class="contact-info-card">
               <div class="contact-info-left">
                 <div class="c-icon-box">📍</div>
                 <div>
-                  <div class="c-label">Dealership Location</div>
+                  <div class="c-label">Location</div>
                   <div class="c-value">Nairobi, Kenya</div>
-                  <div style="font-size:0.75rem;color:var(--text-secondary)">Quick access off Thika Superhighway &amp; Eastern Bypass</div>
+                  <div style="font-size:0.75rem;color:var(--text-secondary)">Serving buyers &amp; partner showrooms countrywide</div>
                 </div>
               </div>
-              <a href="https://maps.google.com/?q=Nairobi,Kenya" target="_blank" rel="noopener" class="btn btn-blue btn-sm">Map →</a>
+              <a
+                href="https://maps.google.com/?q=Nairobi,Kenya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-navy btn-sm"
+              >Map →</a>
             </div>
 
-            <div class="contact-info-card" style="background:var(--blue-deep);color:var(--white);border-color:var(--blue-deep)">
+            <div class="contact-info-card" style="background:var(--navy-deep);color:var(--white);border-color:var(--navy-deep)">
               <div>
-                <div style="font-size:0.72rem;font-weight:800;color:var(--orange);text-transform:uppercase">Working &amp; Dispatch Hours</div>
-                <div style="font-size:0.9rem;font-weight:700;margin-top:3px">Car dealership: Contact us for opening hours</div>
-                <div style="font-size:0.78rem;color:rgba(255,255,255,0.78)">New, locally used and imported vehicles</div>
+                <div style="font-size:0.72rem;font-weight:800;color:var(--gold-bright);text-transform:uppercase;letter-spacing:0.06em">Tyrell Automotive Desk</div>
+                <div style="font-size:0.9rem;font-weight:700;margin-top:3px">Imports • Locally Used Cars • Showroom Partnerships</div>
+                <div style="font-size:0.78rem;color:rgba(255,255,255,0.78)">Reach us via call, WhatsApp, email, or Instagram DM</div>
               </div>
             </div>
           </div>
 
-          <!-- Instant Message Form -->
+          <!-- Direct Inquiry Form -->
           <div class="contact-form-box">
-            <h3 style="font-size:1.1rem;font-weight:800;color:var(--blue-deep);margin-bottom:12px">
+            <h3 style="font-size:1.12rem;font-weight:900;color:var(--navy-deep);margin-bottom:12px">
               Send a Direct Inquiry
             </h3>
             <form id="directContactForm" class="form-grid-2">
@@ -518,22 +909,23 @@
               <div class="form-field full">
                 <label for="contactTopic">How Can We Help?</label>
                 <select id="contactTopic" class="compact-select">
-                  <option value="Car Purchase / Quotation">Buy a Locally Used Car / Request Quotation</option>
-                  <option value="Sell / Consign My Car">Sell My Car With MikeMotors[MM]</option>
-                  <option value="Vehicle Information">Ask about a vehicle</option>
-                  <option value="Import Finance / Insurance">Import finance or insurance enquiry</option>
+                  <option value="Import with Tyrell Automotive">Import a Vehicle with Tyrell Automotive</option>
+                  <option value="Locally Used Car Purchase">Buy a Locally Used Car / Request Quote</option>
+                  <option value="Register Showroom (Commission Partnership)">Register My Showroom (Commission Partnership)</option>
+                  <option value="Sell / Trade-In My Car">Sell or Trade-In My Car</option>
+                  <option value="Finance & Insurance Partner Inquiry">Finance &amp; Insurance Partner Inquiry</option>
                 </select>
               </div>
               <div class="form-field full">
                 <label for="contactMessage">Message</label>
-                <textarea id="contactMessage" class="compact-textarea" placeholder="Tell us the vehicle you are interested in or what you need help with..." required></textarea>
+                <textarea id="contactMessage" class="compact-textarea" placeholder="Tell us the vehicle you want to import, buy, or list from your showroom..." required></textarea>
               </div>
-              <div class="form-field full" style="display:flex;gap:8px;flex-wrap:wrap">
-                <button type="submit" class="btn btn-orange" style="flex:1">
-                  Send on WhatsApp (0729425345)
+              <div class="form-field full form-submit-row">
+                <button type="submit" class="btn btn-gold" style="flex:1">
+                  Send on WhatsApp (0113286668)
                 </button>
-                <button type="button" id="sendViaEmailBtn" class="btn btn-blue">
-                  Send via WhatsApp
+                <button type="button" id="sendViaEmailBtn" class="btn btn-navy">
+                  Send via Email
                 </button>
               </div>
             </form>
@@ -545,33 +937,54 @@
 
   <!-- Site Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--white)">MikeMotors[MM]</strong> — Nairobi, Kenya
-        <div style="font-size:0.76rem;margin-top:3px">New Cars • Locally Used Cars • Imports • Finance &amp; Insurance Partners</div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand-block">
+          <img
+            src="assets/images/tyrell-logo-white.png"
+            alt="Tyrell Automotive"
+            class="footer-logo-img"
+          />
+          <div style="font-size:0.78rem;color:var(--gold-bright);font-weight:700">
+            Strictly in the Business of Delivering Dreams.
+          </div>
+          <div style="font-size:0.76rem">Imports • Locally Used Cars • Partner Showrooms</div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#import" data-switch-tab="import">Import</a>
+          <a href="#locally-used" data-switch-tab="local">Locally Used</a>
+          <a href="#showrooms" data-switch-tab="showrooms">Showrooms</a>
+          <a href="tel:0113286668">☎ 0113286668</a>
+          <a href="mailto:TyrellAutomotiveKe@gmail.com">✉ TyrellAutomotiveKe@gmail.com</a>
+          <a
+            href="https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >Instagram</a>
+        </div>
       </div>
-      <div style="display:flex;gap:14px;flex-wrap:wrap">
-        <a href="tel:0729425345">☎ 0729425345</a>
-        <a href="https://wa.me/254729425345" target="_blank" rel="noopener">WhatsApp</a>
-        <span>📍 Nairobi, Kenya</span>
+      <div class="footer-bottom-copy">
+        <span>© 2026 Tyrell Automotive. All rights reserved.</span>
+        <span>Nairobi, Kenya</span>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Car Comparison Tray (Appears dynamically when 1–3 cars are selected) -->
+  <!-- Floating Car Comparison Tray -->
   <div class="compare-tray hidden" id="compareTray" role="region" aria-label="Selected Cars Comparison">
     <span class="compare-tray-label" id="compareTrayText">Compare (0)</span>
-    <button type="button" class="btn btn-orange btn-sm" id="openCompareModalBtn">Compare Now</button>
+    <button type="button" class="btn btn-gold btn-sm" id="openCompareModalBtn">Compare Now</button>
     <button type="button" class="win-ctrl-btn" id="clearCompareBtn" aria-label="Clear compared cars">✕</button>
   </div>
 
-  <!-- FLOATING WHATSAPP BUTTON ON THE RIGHT-HAND SIDE -->
+  <!-- Floating WhatsApp Button -->
   <a
-    href="https://wa.me/254729425345?text=Hello%20MikeMotors%5BMM%5D%20Nairobi%2C%20I%20am%20visiting%20your%20website%20and%20would%20like%20to%20inquire."
+    href="https://wa.me/254113286668?text=Hello%20Tyrell%20Automotive%2C%20I%20am%20visiting%20your%20website%20and%20would%20like%20to%20inquire."
     target="_blank"
-    rel="noopener"
+    rel="noopener noreferrer"
     class="floating-whatsapp"
-    aria-label="Chat with MikeMotors[MM] on WhatsApp 0729425345"
+    aria-label="Chat with Tyrell Automotive on WhatsApp 0113286668"
   >
     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.21-4.97-4.4-.15-.19-1.19-1.58-1.19-3.02 0-1.44.75-2.14 1.02-2.44.27-.29.59-.37.78-.37.19 0 .39.01.56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.56.34.07.12.07.7-.17 1.38z"/>
@@ -579,15 +992,15 @@
     <span>WhatsApp Us</span>
   </a>
 
-  <!-- Vehicle Specs Lightbox Modal -->
-  <div class="modal-backdrop hidden" id="genericModal" role="dialog" aria-modal="true">
-    <div class="modal-card">
+  <!-- Reusable Lightbox Modal (Car Specs, Comparison, Showroom Stock, Sell/Trade-In) -->
+  <div class="modal-backdrop hidden" id="genericModal" role="dialog" aria-modal="true" aria-label="Details Modal">
+    <div class="modal-card" id="genericModalCard">
       <button type="button" class="modal-close" aria-label="Close modal">×</button>
       <div class="modal-body" id="genericModalBody"></div>
     </div>
   </div>
 
-  <!-- Feedback Toast -->
+  <!-- Toast Feedback -->
   <div class="toast-msg hidden" id="toastMsg" role="status" aria-live="polite"></div>
 
   <script src="js/data.js"></script>

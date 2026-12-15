@@ -1,27 +1,33 @@
-# MK Motors Hub & Garage — Ruiru, Kenya
+# Tyrell Automotive — Nairobi, Kenya
 
-Pure **HTML5, CSS3, and Vanilla JavaScript** single-page continuous-scroll automotive platform built for **MK Motors Hub & Garage** in **Ruiru, Kenya**.
+> *Strictly in the Business of Delivering Dreams.*
+
+Pure **HTML5, CSS3, and Vanilla JavaScript** single-page automotive marketplace for **Tyrell Automotive** in **Nairobi, Kenya**.
+
+## Contacts & Social
+
+- **Phone / WhatsApp**: `0113286668`
+- **Email**: `TyrellAutomotiveKe@gmail.com`
+- **Instagram**: [https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw==](https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw==)
 
 ## Key Features
 
-- **Color Theme**: Vibrant Automotive Orange (`#FF5A00`), Deep Royal Navy Blue (`#08182E` / `#143B73`), and Crisp Pure White (`#FFFFFF`).
-- **Continuous Single-Scroll Experience**: Seamless vertical progression with top scroll progress indicator and active scroll-spy navigation across all sections:
-  1. **Home (`#home`)**: High-conversion showroom hero, instant Quick Stock Finder, and an embedded **Minimized Live Window Slideshow** featuring clean units and happy Kenyan client key handovers with an exact **2-second (`2000ms`) refresh cycle** (plus Pause & Floating Mini-Window mode).
-  2. **Cars (`#cars`)**: Interactive **Buy a Car [Default] / Sell With MK Motors** segmented switcher, multi-attribute car-website filters (Keyword Search, Body Type pills, Make, Budget in KES, Fuel, Drivetrain, Sort order), full vehicle specifications, 120-point inspection modal, and one-tap **Request Quotation on WhatsApp** (`0701988296`).
-  3. **Garage (`#garage`)**: Full-service Ruiru mechanical, OBD-II pre-purchase diagnostic, suspension, gearbox, hybrid, and spray-booth bays with direct WhatsApp slot booking.
-  4. **Professional Transportations (`#transport`)**: Filterable gallery showcasing flatbed recovery and highway car-carrier movements across Kenya (Ruiru/Nairobi, Mombasa Highway, Rift Valley, Kisumu/Western, Mt. Kenya) with lightbox zoom and route quote links.
-  5. **About Us (`#about`)**: Concise, factual overview of MK Motors Hub & Garage operations under one roof in Ruiru, Kenya.
-  6. **Google Verified Reviews (`#reviews`)**: **50 verified client reviews**, displaying **3 reviews at a time** and automatically refreshing every **5 seconds (`5000ms`)**, plus a full 50-review browser modal.
-  7. **Contact (`#contact`) & Floating Right-Hand WhatsApp Button**: Direct links for **0701988296**, **moseskibe701@gmail.com**, and **Ruiru, Kenya**, alongside a persistent right-hand floating WhatsApp button.
-- **Mobile-First 2-Per-Row Layout**: Compact minimized icons and inputs on mobile screens (`<= 768px`), displaying **2 product/service cards per row** cleanly without horizontal overflow.
+- **Brand Identity & Logo**: Extracted transparent **Tyrell Automotive** wordmark/emblem (`tyrell-logo-dark.png`, `tyrell-logo-white.png`, `tyrell-logo-gold.png`, and `tyrell-favicon.png`) sourced from `assets/images/Tyrell Automotive Range Rover Advertisement.png`, paired with a deep obsidian navy (`#09131F`), champagne gold (`#D4AF63`), and crisp white (`#FFFFFF`) palette.
+- **Top Utility Strip & Sticky Header**: Prominent **Instagram** link at the top of the site (desktop and mobile), direct call/email links, and quick section navigation.
+- **Hero & 2-Second Live Showcase Window**: Showcases the Range Rover advertisement banner, direct imports, locally used units, and partner showrooms with pause and floating mini-window controls.
+- **3-Toggle Marketplace**:
+  1. **Import with Tyrell Automotive**: 4-step direct sourcing process (`Japan`, `UK`, `UAE`, `South Africa`), popular direct-import showcase cards with landed guides, and a custom import request form (WhatsApp & Email).
+  2. **Locally Used Cars**: Multi-attribute search & filters (Body Type, Make, Year, Budget, Fuel, Drivetrain, Sort), 12 vehicles linked to partner showrooms, side-by-side comparison tray (up to 3 cars), specs modal with deposit/installment estimator, and a Sell / Trade-In modal.
+  3. **Showrooms**: Filterable directory of partner showrooms (by Nairobi corridor or keyword), per-showroom stock viewer with referral attribution for commission tracking, and a **Showroom Registration Form** inviting dealerships across Kenya to register and sell through Tyrell Automotive on a commission basis.
+- **Mobile 2-Per-Row Grid**: Displays imports, locally used vehicles, and showrooms cleanly at **2 cards per row** on mobile (`<= 768px`) without horizontal overflow.
 
 ## Project Structure
 
-- `index.html` — Main semantic continuous-scroll markup and modals
-- `css/styles.css` — Custom responsive layout, animations, and mobile 2-column grid rules
-- `js/data.js` — Vehicles catalog, slideshow slides, garage bays, transport routes, and all 50 verified reviews
-- `js/app.js` — Vanilla JS interactive state, timers, filtering, modals, and scroll spy
-- `assets/images/` — Local verified photography assets
+- `index.html` — Main semantic markup, 3-toggle marketplace, modals, and contacts
+- `css/styles.css` — Responsive design system and mobile 2-column grid layout
+- `js/data.js` — Brand config, hero slideshow, import showcase, partner showrooms, and locally used inventory
+- `js/app.js` — Vanilla JS tab switching, filtering, modals, comparisons, and WhatsApp/Email form handlers
+- `assets/images/` — Brand artwork, extracted transparent logos, Range Rover import crop, and vehicle/showroom photography
 
 ## Run Locally
 
