@@ -1,111 +1,293 @@
 /* ==========================================================================
-   MikeMotors[MM] — Nairobi, Kenya
-   Complete Data Catalog:
-   - Minimized Window Slideshow (Units + Happy Kenyan Clients — 2s cadence)
-   - 12 Locally Used Vehicles (Full Car-Website Specs & Filters)
+   Tyrell Automotive — Nairobi, Kenya
+   "Strictly in the Business of Delivering Dreams."
+   Data Catalog:
+   - Brand & Contact Configuration
+   - Hero Minimized Window Slideshow (2s cadence)
+   - Import with Tyrell Automotive Showcase Catalog
+   - Registered Partner Showrooms Directory (Commission Model)
+   - Locally Used Vehicles Inventory (12 Units linked to Showrooms)
    ========================================================================== */
 
-window.MK_CONFIG = {
-  businessName: "MikeMotors[MM]",
-  phoneDisplay: "0729 425 345",
-  phoneRaw: "0729425345",
-  whatsappIntl: "254729425345",
-  email: "",
+window.TYRELL_CONFIG = {
+  businessName: "Tyrell Automotive",
+  tagline: "Strictly in the Business of Delivering Dreams.",
+  phoneDisplay: "0113286668",
+  phoneRaw: "0113286668",
+  whatsappIntl: "254113286668",
+  email: "TyrellAutomotiveKe@gmail.com",
+  instagramUrl: "https://www.instagram.com/tyrell_automotive?evlk=ZDNlZDc0MzIxNw==",
+  instagramHandle: "@tyrell_automotive",
   location: "Nairobi, Kenya",
-  locationDetail: "Nairobi, Kenya",
-  heroSlideshowIntervalMs: 2000, // Exact 2 seconds refresh rate
-  reviewsRefreshIntervalMs: 5000, // Exact 5 seconds refresh rate
-  reviewsPerBatch: 3 // Shows 3 at a go
+  heroSlideshowIntervalMs: 2000
 };
 
-/* 1. HOME PAGE MINIMIZED WINDOW SLIDESHOW (Alternates Units & Happy Kenyan Clients every 2s) */
+/* 1. HOME MINIMIZED LIVE WINDOW SLIDESHOW (2-second refresh) */
 window.HERO_SLIDES = [
   {
     id: "slide-1",
-    type: "HAPPY CLIENT",
-    tag: "Key Handover • Nairobi Yard",
-    title: "Mr. & Mrs. Kamau — Clean Mazda CX-5",
-    caption: "Full OBD inspection & same-day NTSA TIMS transfer completed in Nairobi.",
-    image: "assets/images/client-handover-1.jpg"
+    type: "TYRELL AUTOMOTIVE",
+    tag: "Strictly Delivering Dreams",
+    title: "Range Rover — Signature Direct Import",
+    caption: "Bespoke vehicle sourcing from UK, UAE & Japan straight to Nairobi.",
+    image: "assets/images/Tyrell Automotive Range Rover Advertisement.png",
+    fit: "contain",
+    bg: "linear-gradient(180deg, #2f4950 0%, #7c959e 52%, #1d2326 100%)",
+    hideOverlay: true
   },
   {
     id: "slide-2",
-    type: "AVAILABLE UNIT",
-    tag: "Locally Used • Ready Transfer",
-    title: "2017 Toyota Prado TX-L 2.8D 4WD",
-    caption: "94,000 km • Original paint • Verified clean logbook at MikeMotors[MM].",
-    image: "assets/images/car-prado.jpg"
+    type: "IMPORT WITH TYRELL",
+    tag: "UK / UAE Direct Source",
+    title: "Range Rover Vogue / Autobiography",
+    caption: "Full inspection, shipping, KRA duty clearance & Nairobi handover.",
+    image: "assets/images/import-rangerover.jpg",
+    fit: "cover"
   },
   {
     id: "slide-3",
-    type: "HAPPY CLIENT",
-    tag: "Verified Handover • Nairobi",
-    title: "David Njuguna — Land Cruiser Prado TX",
-    caption: "Serviced at MikeMotors[MM] before handover & delivered with zero mechanical fault.",
-    image: "assets/images/client-handover-2.jpg"
+    type: "LOCALLY USED",
+    tag: "Ready for Viewing • Nairobi",
+    title: "2017 Toyota Prado TX-L 2.8D 4WD",
+    caption: "94,000 km • Clean logbook • Available through Nairobi Auto Mart.",
+    image: "assets/images/car-prado.jpg",
+    fit: "cover"
   },
   {
     id: "slide-4",
-    type: "AVAILABLE UNIT",
-    tag: "Work & Safari • KDM Series",
-    title: "2018 Toyota Hilux Revo 2.8 GD-6 4x4",
-    caption: "Clean double cab • Verified chassis & transfer case • Ready for viewing.",
-    image: "assets/images/car-hilux.jpg"
+    type: "SHOWROOM PARTNER",
+    tag: "Commission Network • Upper Hill",
+    title: "Crown Automotive Kenya — Featured Yard",
+    caption: "Premium SUVs & executive crossovers available via Tyrell Automotive.",
+    image: "assets/images/car-harrier.jpg",
+    fit: "cover"
   },
   {
     id: "slide-5",
-    type: "HAPPY CLIENT",
-    tag: "Happy Buyer • Kiambu / Nairobi",
-    title: "Faith Wanjiku — Crossover Handover",
-    caption: "Traded up cleanly through MikeMotors[MM] Hub with instant valuation.",
-    image: "assets/images/client-handover-3.jpg"
+    type: "IMPORT WITH TYRELL",
+    tag: "Japan Direct Import",
+    title: "Mercedes-Benz C200 Avantgarde (W205)",
+    caption: "Clean European executive sedan sourced to your exact spec & budget.",
+    image: "assets/images/car-c200.jpg",
+    fit: "cover"
   },
   {
     id: "slide-6",
-    type: "AVAILABLE UNIT",
-    tag: "Hybrid RS • KDL Series",
-    title: "2017 Honda Vezel Hybrid RS Sensing",
-    caption: "71,400 km • 21 km/L economy • 92% hybrid battery health verified.",
-    image: "assets/images/car-vezel.jpg"
+    type: "SHOWROOM PARTNER",
+    tag: "Mombasa Road • Nairobi",
+    title: "Premier Auto Yard — Locally Used Stock",
+    caption: "Quality Japanese crossovers including Mazda CX-5 AWD & more.",
+    image: "assets/images/car-cx5.jpg",
+    fit: "cover"
   },
   {
     id: "slide-7",
-    type: "IMPORTS",
-    tag: "Imported Vehicles • Nairobi",
-    title: "Looking for an Imported Vehicle?",
-    caption: "Talk to us about sourcing an import and available finance and insurance partners.",
-    image: "assets/images/car-prado.jpg"
+    type: "LOCALLY USED",
+    tag: "Hybrid RS • KDL Series",
+    title: "2017 Honda Vezel Hybrid RS Sensing",
+    caption: "71,400 km • Fuel-efficient hybrid • Listed via Modern Auto Showroom.",
+    image: "assets/images/car-vezel.jpg",
+    fit: "cover"
   },
   {
     id: "slide-8",
-    type: "AVAILABLE UNIT",
-    tag: "Turbo AWD • KCM Series",
-    title: "2016 Subaru Forester 2.0XT EyeSight",
-    caption: "88,500 km • Fresh CVT & suspension service completed at MikeMotors[MM].",
-    image: "assets/images/car-forester.jpg"
-  },
-  {
-    id: "slide-9",
-    type: "NEW & IMPORTED CARS",
-    tag: "120-Point Check • Nairobi",
-    title: "New, Locally Used and Imported Cars",
-    caption: "Contact MikeMotors[MM] in Nairobi about our vehicle options.",
-    image: "assets/images/car-harrier.jpg"
-  },
-  {
-    id: "slide-10",
-    type: "AVAILABLE UNIT",
-    tag: "Executive Sedan • KDF Series",
-    title: "2015 Mercedes-Benz C200 Avantgarde",
-    caption: "84,000 km • Clean Xentry diagnostic report • Spotless leather interior.",
-    image: "assets/images/car-c200.jpg"
+    type: "SHOWROOM PARTNER",
+    tag: "Karen / Ngong Rd",
+    title: "Karen Motors — Family 4WD & AWD Units",
+    caption: "Register your showroom with Tyrell Automotive & earn sales through our site.",
+    image: "assets/images/car-forester.jpg",
+    fit: "cover"
   }
 ];
 
-/* 2. LOCALLY USED CARS INVENTORY (12 Units — 2 per row on Mobile, Full Filter Specs) */
+/* 2. IMPORT WITH TYRELL AUTOMOTIVE — POPULAR DIRECT-IMPORT MODELS */
+window.IMPORT_CATALOG = [
+  {
+    id: "imp-01",
+    make: "Land Rover",
+    model: "Range Rover Vogue / Autobiography",
+    typicalYear: "2019 – 2022",
+    origin: "UK / UAE Import",
+    priceGuide: "From KES 14.5M",
+    engineCc: "3,000cc / 4,400cc",
+    fuel: "Petrol / Diesel",
+    drive: "AWD",
+    leadTime: "6 – 8 Weeks",
+    badge: "Flagship Import",
+    image: "assets/images/import-rangerover.jpg",
+    note: "Bespoke specification sourcing (interior trim, panoramic roof, exterior pack) with finance & insurance partner options."
+  },
+  {
+    id: "imp-02",
+    make: "Toyota",
+    model: "Land Cruiser Prado TX-L / TZ-G",
+    typicalYear: "2019 – 2021",
+    origin: "Japan Import",
+    priceGuide: "Est. KES 6.8M – 8.9M",
+    engineCc: "2,800cc",
+    fuel: "Diesel / Petrol",
+    drive: "4WD",
+    leadTime: "5 – 7 Weeks",
+    badge: "Top Request",
+    image: "assets/images/car-prado.jpg",
+    note: "Direct auction sourcing with pre-export verification, marine insurance, port clearing & NTSA registration."
+  },
+  {
+    id: "imp-03",
+    make: "Mercedes-Benz",
+    model: "C200 Avantgarde / AMG Line",
+    typicalYear: "2019 – 2021",
+    origin: "Japan / UK Import",
+    priceGuide: "Est. KES 4.2M – 5.6M",
+    engineCc: "1,500cc / 2,000cc",
+    fuel: "Petrol",
+    drive: "RWD",
+    leadTime: "5 – 7 Weeks",
+    badge: "Executive Sedan",
+    image: "assets/images/car-c200.jpg",
+    note: "Low-mileage executive units with clean interior trim, full import cost breakdown before ordering."
+  },
+  {
+    id: "imp-04",
+    make: "Toyota",
+    model: "Harrier Elegance / Premium / Z",
+    typicalYear: "2019 – 2022",
+    origin: "Japan Import",
+    priceGuide: "Est. KES 3.6M – 5.2M",
+    engineCc: "2,000cc / 2,500cc",
+    fuel: "Petrol / Hybrid",
+    drive: "2WD / AWD",
+    leadTime: "5 – 6 Weeks",
+    badge: "Popular SUV",
+    image: "assets/images/car-harrier.jpg",
+    note: "Hand-picked high-grade SUVs with transparent CIF, duty, clearing & registration schedule."
+  },
+  {
+    id: "imp-05",
+    make: "Mazda",
+    model: "CX-5 SkyActiv AWD / L-Package",
+    typicalYear: "2019 – 2021",
+    origin: "Japan Import",
+    priceGuide: "Est. KES 2.9M – 3.9M",
+    engineCc: "2,000cc / 2,500cc",
+    fuel: "Petrol / Diesel",
+    drive: "AWD",
+    leadTime: "5 – 6 Weeks",
+    badge: "Value Crossover",
+    image: "assets/images/car-cx5.jpg",
+    note: "Clean family crossover sourced directly to your preferred colour, trim & budget bracket."
+  },
+  {
+    id: "imp-06",
+    make: "Honda",
+    model: "Vezel Hybrid / Touring",
+    typicalYear: "2019 – 2021",
+    origin: "Japan Import",
+    priceGuide: "Est. KES 2.4M – 3.2M",
+    engineCc: "1,500cc",
+    fuel: "Hybrid",
+    drive: "2WD / AWD",
+    leadTime: "5 – 6 Weeks",
+    badge: "Fuel Saver",
+    image: "assets/images/car-vezel.jpg",
+    note: "Verified hybrid systems ideal for urban Nairobi commuting with low running costs."
+  }
+];
+
+/* 3. PARTNER SHOWROOMS DIRECTORY (Illustrative Showcase for Commission Network) */
+window.SHOWROOMS = [
+  {
+    id: "sr-crown",
+    name: "Crown Automotive Kenya",
+    areaKey: "central",
+    areaLabel: "Upper Hill / Nairobi Central",
+    road: "Hospital Road Corridor, Nairobi",
+    specialty: "Premium SUVs & Executive Crossovers",
+    commissionTag: "Partner Showroom",
+    listingType: "Locally Used & Imports",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Curated lineup of executive SUVs and premium Japanese imports, prepared for buyers seeking clean history and straightforward transfers.",
+    image: "assets/images/car-harrier.jpg",
+    highlights: ["Executive SUVs", "Finance-Partner Ready", "Inspected Units"]
+  },
+  {
+    id: "sr-premier",
+    name: "Premier Auto Yard",
+    areaKey: "mombasa-road",
+    areaLabel: "Mombasa Road",
+    road: "Mombasa Road, Nairobi",
+    specialty: "Japanese Crossovers & Family Cars",
+    commissionTag: "Partner Showroom",
+    listingType: "Locally Used",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Well-stocked Mombasa Road dealership focusing on reliable crossovers, family wagons, and fuel-efficient hatchbacks.",
+    image: "assets/images/car-cx5.jpg",
+    highlights: ["Family Crossovers", "Trade-In Friendly", "Fast Viewing"]
+  },
+  {
+    id: "sr-karen",
+    name: "Karen Motors",
+    areaKey: "karen",
+    areaLabel: "Karen / Ngong Rd",
+    road: "Karen — Ngong Road Hub, Nairobi",
+    specialty: "AWD Estates, 4WDs & Used SUVs",
+    commissionTag: "Partner Showroom",
+    listingType: "Used & New Cars",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Specialists in clean AWD crossovers, Subaru models, and high-clearance family SUVs suited for Nairobi and upcountry travel.",
+    image: "assets/images/car-forester.jpg",
+    highlights: ["AWD & 4WD Focus", "Upcountry Ready", "Clean Logbooks"]
+  },
+  {
+    id: "sr-modern",
+    name: "Modern Auto Showroom",
+    areaKey: "westlands",
+    areaLabel: "Westlands / Kiambu Rd",
+    road: "Kiambu Road Corridor, Nairobi",
+    specialty: "Hybrids & Modern Urban SUVs",
+    commissionTag: "Partner Showroom",
+    listingType: "Locally Used & Imports",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Modern showroom presenting hybrid crossovers, compact sedans, and everyday commuter vehicles with verified mileage.",
+    image: "assets/images/car-vezel.jpg",
+    highlights: ["Hybrid Specialists", "Low Mileage", "Urban Commuters"]
+  },
+  {
+    id: "sr-auto-mart",
+    name: "Nairobi Auto Mart",
+    areaKey: "thika-road",
+    areaLabel: "Thika Rd / Bypass",
+    road: "Thika Superhighway Access, Nairobi",
+    specialty: "Land Cruisers, Pickups & 4x4 Utility",
+    commissionTag: "Partner Showroom",
+    listingType: "Locally Used",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Go-to hub for rugged Toyota Prados, double-cab Hilux pickups, and versatile 7-seater SUVs ready for work or safari.",
+    image: "assets/images/car-prado.jpg",
+    highlights: ["Prados & Pickups", "4x4 Utility Stock", "Direct Viewing"]
+  },
+  {
+    id: "sr-autocentre",
+    name: "Autocentre Nairobi",
+    areaKey: "westlands",
+    areaLabel: "Westlands / Kiambu Rd",
+    road: "Westlands Business District, Nairobi",
+    specialty: "European & Executive Sedans",
+    commissionTag: "Partner Showroom",
+    listingType: "Executive & Imports",
+    viewingNote: "Viewing coordinated via Tyrell Automotive",
+    description: "Executive dealership featuring Mercedes-Benz, Volkswagen, and European luxury models with appointment-based test drives.",
+    image: "assets/images/car-c200.jpg",
+    highlights: ["European Luxury", "Appointment Drives", "Executive Stock"]
+  }
+];
+
+/* 4. LOCALLY USED CARS INVENTORY (12 Units — Linked to Showrooms for Commission Tracking) */
 window.CARS_INVENTORY = [
   {
-    id: "mk-01",
+    id: "ta-01",
+    showroomId: "sr-auto-mart",
+    showroomName: "Nairobi Auto Mart",
     make: "Toyota",
     model: "Land Cruiser Prado TX-L",
     year: 2017,
@@ -123,10 +305,12 @@ window.CARS_INVENTORY = [
     featured: true,
     image: "assets/images/car-prado.jpg",
     highlights: ["7-Seater Leather", "1GD 2.8L Turbo Diesel", "Kinetic Suspension", "Sunroof & 360 Cam"],
-    inspectionNote: "Full MikeMotors[MM] 120-point pass: clean injector balance values, dry undercarriage, cold AC, genuine mileage."
+    inspectionNote: "Listed through Tyrell Automotive: clean injector balance values, dry undercarriage, cold AC, verified mileage."
   },
   {
-    id: "mk-02",
+    id: "ta-02",
+    showroomId: "sr-karen",
+    showroomName: "Karen Motors",
     make: "Subaru",
     model: "Forester 2.0XT EyeSight",
     year: 2016,
@@ -140,14 +324,16 @@ window.CARS_INVENTORY = [
     mileageKm: 88500,
     plateSeries: "KCM Series",
     color: "Deep Metallic Blue",
-    badge: "Garage Serviced",
+    badge: "AWD Turbo",
     featured: true,
     image: "assets/images/car-forester.jpg",
     highlights: ["Symmetrical AWD", "X-Mode Hill Descent", "EyeSight Assist", "Heated Half-Leather"],
-    inspectionNote: "Fresh Motul turbo service & genuine Subaru CVT fluid flush just completed at MikeMotors[MM] Nairobi."
+    inspectionNote: "Fresh engine oil & CVT check documented; viewing arranged by Tyrell Automotive at Karen Motors."
   },
   {
-    id: "mk-03",
+    id: "ta-03",
+    showroomId: "sr-premier",
+    showroomName: "Premier Auto Yard",
     make: "Mazda",
     model: "CX-5 2.2D SkyActiv AWD",
     year: 2017,
@@ -161,14 +347,16 @@ window.CARS_INVENTORY = [
     mileageKm: 79200,
     plateSeries: "KCD Series",
     color: "Soul Red Crystal",
-    badge: "Lady Driven",
+    badge: "SkyActiv AWD",
     featured: true,
     image: "assets/images/car-cx5.jpg",
-    highlights: ["BOSE Sound", " Heads-Up Display", "19-inch Alloys", "Reverse Camera"],
-    inspectionNote: "Intake manifold cleaned, coolant pressure tested, crisp automatic shifts and spotless interior trim."
+    highlights: ["BOSE Sound", "Heads-Up Display", "19-inch Alloys", "Reverse Camera"],
+    inspectionNote: "Clean intake & smooth automatic shifts, spotless interior trim. Available at Premier Auto Yard (Mombasa Rd)."
   },
   {
-    id: "mk-04",
+    id: "ta-04",
+    showroomId: "sr-crown",
+    showroomName: "Crown Automotive Kenya",
     make: "Toyota",
     model: "Harrier 2.0 Premium",
     year: 2016,
@@ -186,10 +374,12 @@ window.CARS_INVENTORY = [
     featured: true,
     image: "assets/images/car-harrier.jpg",
     highlights: ["Power Boot", "Alcantara & Leather", "LED Sequential Lights", "Lane Keep Assist"],
-    inspectionNote: "Zero accident history, original factory paint depth verified, silent Valvematic 3ZR engine."
+    inspectionNote: "Zero accident record, original paint sheen, silent Valvematic engine. Viewing via Crown Automotive Kenya."
   },
   {
-    id: "mk-05",
+    id: "ta-05",
+    showroomId: "sr-auto-mart",
+    showroomName: "Nairobi Auto Mart",
     make: "Toyota",
     model: "Hilux Revo 2.8 GD-6 Double Cab",
     year: 2018,
@@ -206,11 +396,13 @@ window.CARS_INVENTORY = [
     badge: "Work & Safari Ready",
     featured: true,
     image: "assets/images/car-hilux.jpg",
-    highlights: ["Diff Lock 4x4", "Nudge Bar & Roll Bar", "A/T BFGoodrich Tyres", "Bed Liner Fitted"],
-    inspectionNote: "Never used in mining/heavy quarry work; leaf springs, bushes, transfer case & turbo fully verified."
+    highlights: ["Diff Lock 4x4", "Nudge Bar & Roll Bar", "A/T Tyres", "Bed Liner Fitted"],
+    inspectionNote: "Light private use only; suspension, transfer case & turbo verified. Listed through Nairobi Auto Mart."
   },
   {
-    id: "mk-06",
+    id: "ta-06",
+    showroomId: "sr-modern",
+    showroomName: "Modern Auto Showroom",
     make: "Honda",
     model: "Vezel Hybrid RS Sensing",
     year: 2017,
@@ -227,11 +419,13 @@ window.CARS_INVENTORY = [
     badge: "21 km/L Economy",
     featured: true,
     image: "assets/images/car-vezel.jpg",
-    highlights: ["Honda Sensing", "Paddle Shifters", "Dual Clutch serviced", "Sport RS Trim"],
-    inspectionNote: "Hybrid battery state-of-health 92% on scanner; actuator fluid freshly bled at MikeMotors[MM]."
+    highlights: ["Honda Sensing", "Paddle Shifters", "Dual Clutch Serviced", "Sport RS Trim"],
+    inspectionNote: "Strong hybrid battery state-of-health check; clean RS trim available through Modern Auto Showroom."
   },
   {
-    id: "mk-07",
+    id: "ta-07",
+    showroomId: "sr-premier",
+    showroomName: "Premier Auto Yard",
     make: "Nissan",
     model: "X-Trail 2.0 NT32 (7-Seater)",
     year: 2016,
@@ -248,11 +442,13 @@ window.CARS_INVENTORY = [
     badge: "Family 7-Seater",
     featured: false,
     image: "assets/images/car-xtrail.webp",
-    highlights: ["Selectable 4WD-i", "7 Seats", "360 Around-View", "Waterproof Wipe Seats"],
-    inspectionNote: "Transmission oil cooler inspected, new front shock mounts fitted, ready for upcountry travel."
+    highlights: ["Selectable 4WD-i", "7 Seats", "360 Around-View", "Wipe-Clean Seats"],
+    inspectionNote: "Transmission oil cooler inspected and suspension refreshed, ready for family travel."
   },
   {
-    id: "mk-08",
+    id: "ta-08",
+    showroomId: "sr-autocentre",
+    showroomName: "Autocentre Nairobi",
     make: "Volkswagen",
     model: "Tiguan 1.4 TSI R-Line",
     year: 2016,
@@ -270,10 +466,12 @@ window.CARS_INVENTORY = [
     featured: false,
     image: "assets/images/car-tiguan.jpg",
     highlights: ["Virtual Cockpit", "DSG Serviced", "R-Line Alloys", "Apple CarPlay"],
-    inspectionNote: "Mechatronic unit & water pump inspected with zero fault codes on VCDS diagnostic scan."
+    inspectionNote: "Mechatronic unit & water pump inspected with clear diagnostic scan at Autocentre Nairobi."
   },
   {
-    id: "mk-09",
+    id: "ta-09",
+    showroomId: "sr-modern",
+    showroomName: "Modern Auto Showroom",
     make: "Toyota",
     model: "Fielder Hybrid WxB",
     year: 2016,
@@ -291,10 +489,12 @@ window.CARS_INVENTORY = [
     featured: false,
     image: "assets/images/car-fielder.jpg",
     highlights: ["24 km/L Economy", "WxB Sport Seats", "HID Bi-Beam Lights", "Spacious Cargo"],
-    inspectionNote: "Hybrid cells balanced and verified healthy; new brake pads & alignment done at Nairobi workshop."
+    inspectionNote: "Healthy hybrid battery cells, fresh brake pads & clean cabin trim."
   },
   {
-    id: "mk-10",
+    id: "ta-10",
+    showroomId: "sr-autocentre",
+    showroomName: "Autocentre Nairobi",
     make: "Mercedes-Benz",
     model: "C200 Avantgarde (W205)",
     year: 2015,
@@ -312,10 +512,12 @@ window.CARS_INVENTORY = [
     featured: false,
     image: "assets/images/car-c200.jpg",
     highlights: ["7G-Tronic Plus", "Artico Leather", "Agility Select", "Active Park Assist"],
-    inspectionNote: "Xentry STAR diagnostic scan completely clear; control arms and bushings tight and silent."
+    inspectionNote: "Clean diagnostic check and tight, quiet suspension. Appointment viewing via Tyrell Automotive."
   },
   {
-    id: "mk-11",
+    id: "ta-11",
+    showroomId: "sr-karen",
+    showroomName: "Karen Motors",
     make: "Mitsubishi",
     model: "Outlander 2.4G 4WD",
     year: 2016,
@@ -333,10 +535,12 @@ window.CARS_INVENTORY = [
     featured: false,
     image: "assets/images/car-outlander.jpg",
     highlights: ["S-AWC 4WD Lock", "7-Passenger", "Paddle Shifters", "Rockford Audio"],
-    inspectionNote: "High ground clearance suited for Kenyan roads, clean underbody and responsive MIVEC engine."
+    inspectionNote: "High ground clearance built for Kenyan roads, clean underbody and responsive MIVEC engine."
   },
   {
-    id: "mk-12",
+    id: "ta-12",
+    showroomId: "sr-crown",
+    showroomName: "Crown Automotive Kenya",
     make: "Suzuki",
     model: "Swift 1.2 XG / RS",
     year: 2017,
@@ -354,188 +558,6 @@ window.CARS_INVENTORY = [
     featured: false,
     image: "assets/images/car-swift.jpg",
     highlights: ["19 km/L Town Run", "Keyless Push Start", "Steering Controls", "Low Maintenance"],
-    inspectionNote: "Ideal daily Nairobi-Nairobi commuter; crisp engine compression, ice-cold AC & brand new tyres."
+    inspectionNote: "Economical Nairobi commuter with crisp engine performance, cold AC & healthy tyres."
   }
-];
-
-/* 3. GARAGE SERVICES IN RUIRU, KENYA */
-window.GARAGE_SERVICES = [
-  {
-    id: "gar-01",
-    code: "BAY 01",
-    title: "OBD-II & Pre-Purchase Inspection",
-    shortDesc: "Full scanner check on ECU, gearbox, ABS, hybrid battery cells & paint depth before buying any locally used car.",
-    turnaround: "60 Mins",
-    image: "assets/images/car-harrier.jpg",
-    items: ["Live ECU & Gearbox Scan", "Hybrid Battery Health %", "Lift Chassis & Rust Check"]
-  },
-  {
-    id: "gar-02",
-    code: "BAY 02",
-    title: "Suspension, Steering & Brakes",
-    shortDesc: "Heavy-duty shock absorbers, control arm bushes, rack ends, disc skimming & ceramic pads built for Kenyan roads.",
-    turnaround: "Same Day",
-    image: "assets/images/garage-suspension.jpg",
-    items: ["Shocks, Struts & Bushes", "Brake Discs & Pads", "3D Wheel Alignment"]
-  },
-  {
-    id: "gar-03",
-    code: "BAY 03",
-    title: "Bodywork, Spray Booth & Buffing",
-    shortDesc: "Factory computerized paint matching, dent pull-outs, machine buffing, headlight restoration & ceramic coat.",
-    turnaround: "1–3 Days",
-    image: "assets/images/garage-bodywork.jpg",
-    items: ["Oven Bake Respray", "3-Stage Machine Polish", "Dent & Bumper Repair"]
-  },
-  {
-    id: "gar-04",
-    code: "BAY 04",
-    title: "Engine, Turbo & Cooling Service",
-    shortDesc: "Genuine synthetic oil packages, injector cleaning, DPF service, timing chains & radiator pressure testing.",
-    turnaround: "90 Mins",
-    image: "assets/images/car-harrier.jpg",
-    items: ["Genuine Oil & Filters", "Diesel Injector & DPF", "Cooling & Overheat Fix"]
-  },
-  {
-    id: "gar-05",
-    code: "BAY 05",
-    title: "CVT, Automatic Gearbox & 4WD",
-    shortDesc: "Genuine CVT/ATF fluid exchange, strainer replacement, transfer case & differential oil servicing.",
-    turnaround: "2.5 Hours",
-    image: "assets/images/garage-suspension.jpg",
-    items: ["Subaru / Nissan / Toyota CVT", "7G / DSG Oil Service", "4x4 Diff & Transfer Case"]
-  },
-  {
-    id: "gar-06",
-    code: "BAY 06",
-    title: "Hybrid Systems & Auto Electrical",
-    shortDesc: "Hybrid cell balancing, AC gas refilling, smart key coding, alternators, starters & parasitic drain diagnosis.",
-    turnaround: "Same Day",
-    image: "assets/images/garage-bodywork.jpg",
-    items: ["Hybrid Cell Reconditioning", "AC Regas & Compressor", "ECU & Smart Key Coding"]
-  }
-];
-
-/* 4. PROFESSIONAL TRANSPORTATIONS GALLERY (Movements Across Kenya) */
-window.TRANSPORT_GALLERY = [
-  {
-    id: "tr-01",
-    region: "mombasa",
-    route: "Mombasa → Nairobi / Nairobi",
-    corridor: "Mombasa Highway (A109)",
-    unitMoved: "Toyota Land Cruiser Prado TX",
-    mode: "Single-Unit Flatbed Carrier",
-    eta: "Same-Day / Overnight",
-    image: "assets/images/transport-mombasa.jpg",
-    caption: "Port & coastal pickup delivered straight to MikeMotors[MM] Nairobi with 4-point wheel-strap lashing."
-  },
-  {
-    id: "tr-02",
-    region: "rift-valley",
-    route: "Nairobi → Nakuru & Eldoret",
-    corridor: "Nairobi–Nakuru–Eldoret Highway (A104)",
-    unitMoved: "Multi-Unit SUV Batch",
-    mode: "Multi-Deck Car Transporter",
-    eta: "4–6 Hours Dispatch",
-    image: "assets/images/transport-riftvalley.jpg",
-    caption: "Scheduled carrier movement delivering inspected units safely up the Rift Valley corridor."
-  },
-  {
-    id: "tr-03",
-    region: "nairobi",
-    route: "Nairobi → Thika Rd, Kiambu & Westlands",
-    corridor: "Thika Superhighway & Bypass",
-    unitMoved: "Volkswagen Tiguan R-Line",
-    mode: "Hydraulic Tilt-Bed Flatbed",
-    eta: "45–90 Mins",
-    image: "assets/images/car-prado.jpg",
-    caption: "Doorstep client handover and workshop pickup across Nairobi, Kahawa Sukari, Kiambu & Nairobi."
-  },
-  {
-    id: "tr-04",
-    region: "western",
-    route: "Nairobi → Kisumu, Kericho & Kakamega",
-    corridor: "Western Kenya Corridor (B1)",
-    unitMoved: "Clean Hatchbacks & Crossovers",
-    mode: "Twin-Deck Highway Carrier",
-    eta: "Same-Day Arrival",
-    image: "assets/images/transport-kisumu.jpg",
-    caption: "Zero-mileage highway carrier delivery keeping newly purchased vehicles spotless to Western Kenya."
-  },
-  {
-    id: "tr-05",
-    region: "mt-kenya",
-    route: "Nairobi → Thika, Nyeri, Nanyuki & Meru",
-    corridor: "Kenol–Sagana–Nanyuki (A2)",
-    unitMoved: "Toyota Prado 4WD",
-    mode: "Dedicated Recovery Flatbed",
-    eta: "2–4 Hours",
-    image: "assets/images/transport-mtkenya.jpg",
-    caption: "Direct flatbed movement across Mt. Kenya towns for both sold units and garage recovery clients."
-  },
-  {
-    id: "tr-06",
-    region: "nairobi",
-    route: "24/7 Emergency Tow → MikeMotors[MM] Nairobi",
-    corridor: "Eastern Bypass / Nairobi / Juja",
-    unitMoved: "Client Hatchback Recovery",
-    mode: "Rapid Response Tilt-Bed",
-    eta: "25–40 Mins Local",
-    image: "assets/images/transport-ruiru.jpg",
-    caption: "Safe damage-free loading for stalled or accident vehicles straight into our Nairobi diagnostic bay."
-  }
-];
-
-/* 5. EXACTLY 50 GOOGLE VERIFIED REVIEWS ( authentic Kenyan reviewers, 3 shown at a go, 5s refresh ) */
-window.GOOGLE_REVIEWS = [
-  { id: 1, name: "Peter Kamau", area: "Nairobi", time: "2 days ago", rating: 5, category: "Bought Car", text: "Bought my locally used Mazda CX-5 here in Nairobi. Moses let my independent check run side-by-side with their lift scan and the logbook transfer took one afternoon." },
-  { id: 2, name: "Faith Wanjiku", area: "Kahawa Sukari", time: "3 days ago", rating: 5, category: "Bought Car", text: "Cleanest Honda Vezel I viewed after visiting six yards in Nairobi. Honest mileage, fresh gearbox fluid, and zero hidden stories." },
-  { id: 3, name: "Brian Ochieng", area: "Kisumu", time: "4 days ago", rating: 5, category: "Vehicle Transport", text: "Paid after video inspection and MikeMotors[MM] transported my Subaru Forester on a carrier all the way to Kisumu without a scratch." },
-  { id: 4, name: "Mercy Chebet", area: "Nakuru", time: "5 days ago", rating: 5, category: "Bought Car", text: "Got a super clean Nissan X-Trail 7-seater for our family. They serviced everything in their own garage before handing over keys." },
-  { id: 5, name: "Kelvin Mwangi", area: "Thika Rd", time: "6 days ago", rating: 5, category: "Garage Service", text: "My Prado had a stubborn suspension knock other garages missed. MikeMotors[MM] Nairobi diagnosed worn lower bushes on the lift and fixed it in 3 hours." },
-  { id: 6, name: "Esther Njeri", area: "Kiambu", time: "1 week ago", rating: 5, category: "Sold Car", text: "Listed my Toyota Fielder on consignment with MikeMotors[MM] Hub. Sold in 9 days at my target price and payment hit my bank before transfer." },
-  { id: 7, name: "Dennis Kiprotich", area: "Eldoret", time: "1 week ago", rating: 5, category: "Vehicle Transport", text: "Flatbed delivery from Nairobi to Eldoret was right on schedule. Driver shared live WhatsApp location pins throughout the journey." },
-  { id: 8, name: "Lilian Akinyi", area: "Syokimau", time: "1 week ago", rating: 5, category: "Bought Car", text: "Straightforward pricing and genuine locally used units. Moses walked me through every line of the OBD scan report." },
-  { id: 9, name: "Samuel Mutua", area: "Machakos", time: "1 week ago", rating: 5, category: "Garage Service", text: "Brought a car I almost bought elsewhere for pre-purchase check at MikeMotors[MM]—they saved me from a rolled-back odometer and bad CVT!" },
-  { id: 10, name: "Grace Nyambura", area: "Nairobi Bypass", time: "2 weeks ago", rating: 5, category: "Garage Service", text: "Did full major service and 3-stage buffing here. My black Harrier came out looking brand new off the showroom floor." },
-  { id: 11, name: "Hassan Abdi", area: "Mombasa Rd", time: "2 weeks ago", rating: 5, category: "Vehicle Transport", text: "Used MK flatbed transport to move two vehicles from Mombasa highway straight to Nairobi. Very professional crew and fair rates." },
-  { id: 12, name: "Patrick Njuguna", area: "Juja", time: "2 weeks ago", rating: 5, category: "Bought Car", text: "Traded in my old Axio for a clean Forester XT at MikeMotors[MM] Hub. Fair valuation and zero stress from start to finish." },
-  { id: 13, name: "Cynthia Moraa", area: "Westlands", time: "2 weeks ago", rating: 5, category: "Sold Car", text: "Didn't have time for random viewing calls so I gave MikeMotors[MM] my Swift to sell. Smooth process and very transparent agreement." },
-  { id: 14, name: "Josephat Karanja", area: "Nyeri", time: "3 weeks ago", rating: 5, category: "Bought Car", text: "Hilux Double Cab was exactly as described on WhatsApp. Clean chassis, zero rust, 4x4 tested right there in Nairobi." },
-  { id: 15, name: "Beatrice Wambui", area: "Membley, Nairobi", time: "3 weeks ago", rating: 5, category: "Garage Service", text: "Best garage in Nairobi hands down. Neat bays, honest mechanics who actually show you the old parts they replaced." },
-  { id: 16, name: "Victor Otieno", area: "Lang'ata", time: "3 weeks ago", rating: 5, category: "Bought Car", text: "Requested a WhatsApp quotation at 9am, viewed the VW Tiguan at noon in Nairobi, and drove home by 4pm. Super efficient." },
-  { id: 17, name: "Annette Mumbi", area: "Kasarani", time: "3 weeks ago", rating: 5, category: "Garage Service", text: "Fixed my hybrid battery cooling fan and balanced weak cells on my Fielder Hybrid for a fraction of what dealers quoted." },
-  { id: 18, name: "Daniel Kiptoo", area: "Kericho", time: "1 month ago", rating: 5, category: "Vehicle Transport", text: "Reliable carrier service from Nairobi to Kericho town. Car arrived clean with full fuel reading intact as handed over." },
-  { id: 19, name: "Pauline Ndunge", area: "Kitengela", time: "1 month ago", rating: 5, category: "Bought Car", text: "What stood out to me is having both the car yard and real mechanical garage in one compound. Total peace of mind." },
-  { id: 20, name: "Eric Macharia", area: "Thika", time: "1 month ago", rating: 5, category: "Garage Service", text: "Gearbox ATF flush on my Mercedes C200 done with genuine spec oil. Gear changes are silky smooth now." },
-  { id: 21, name: "Sharon Chepkoech", area: "Nanyuki", time: "1 month ago", rating: 5, category: "Vehicle Transport", text: "Called 0729425345 at night when my car stalled near Kenol—MK recovery flatbed arrived in 35 minutes and towed straight to their Nairobi bay." },
-  { id: 22, name: "Martin Githinji", area: "Nairobi", time: "1 month ago", rating: 5, category: "Sold Car", text: "Got instant cash buy-off when relocating abroad. Fair market offer and NTSA TIMS transfer completed right in front of me." },
-  { id: 23, name: "Winnie Auma", area: "Kilimani", time: "1 month ago", rating: 5, category: "Bought Car", text: "Bought a clean lady-driven Suzuki Swift for town errands. Fuel economy is amazing and everything works perfectly." },
-  { id: 24, name: "Stephen Kariuki", area: "Murang'a", time: "1 month ago", rating: 5, category: "Garage Service", text: "Diesel injector calibration and DPF cleaning on my CX-5 eliminated black smoke completely. Highly knowledgeable technicians." },
-  { id: 25, name: "Jacqueline Mutheu", area: "Roysambu", time: "2 months ago", rating: 5, category: "Garage Service", text: "Panel beating and colour matching on my rear bumper was 100% invisible. You cannot tell it was ever touched." },
-  { id: 26, name: "Collins Wekesa", area: "Bungoma", time: "2 months ago", rating: 5, category: "Bought Car", text: "Travelled from Western after getting detailed walkaround videos on WhatsApp. The Outlander was even cleaner in person." },
-  { id: 27, name: "Naomi Njoki", area: "Tatu City, Nairobi", time: "2 months ago", rating: 5, category: "Garage Service", text: "So convenient near Tatu City and Eastern Bypass. I drop my car at 8:30am for service and pick it washed at lunchtime." },
-  { id: 28, name: "George Omondi", area: "South C", time: "2 months ago", rating: 5, category: "Bought Car", text: "No pushy sales talk—Moses just gives honest mechanical facts on each car so you choose confidently." },
-  { id: 29, name: "Purity Kendi", area: "Meru", time: "2 months ago", rating: 5, category: "Vehicle Transport", text: "Flatbed delivery from Nairobi yard right to Meru town gate. Excellent communication the whole way." },
-  { id: 30, name: "Antony Mburu", area: "Githurai 45", time: "2 months ago", rating: 5, category: "Garage Service", text: "Brake discs skimmed and ceramic pads installed quickly. Zero squealing and solid stopping power on Thika Superhighway." },
-  { id: 31, name: "Rebecca Naliaka", area: "Ngong Rd", time: "2 months ago", rating: 5, category: "Sold Car", text: "Sold my Nissan X-Trail through MikeMotors[MM]. They detailed it first in their bay which helped it sell fast." },
-  { id: 32, name: "Simon Kuria", area: "Limuru", time: "3 months ago", rating: 5, category: "Bought Car", text: "Second car our family has bought from MikeMotors[MM] in Nairobi. Clean logbooks and honest history both times." },
-  { id: 33, name: "Doreen Mwende", area: "Embu", time: "3 months ago", rating: 5, category: "Bought Car", text: "Very responsive on WhatsApp and email. Sent me full quotation breakdown within five minutes of asking." },
-  { id: 34, name: "Kennedy Onyango", area: "Embakasi", time: "3 months ago", rating: 5, category: "Garage Service", text: "AC regas and evaporator service solved poor cooling in Nairobi traffic. Cold air within seconds now." },
-  { id: 35, name: "Hilda Jeptoo", area: "Naivasha", time: "3 months ago", rating: 5, category: "Vehicle Transport", text: "Towed my SUV safely from Naivasha highway to Nairobi when the radiator hose burst, repaired it same day!" },
-  { id: 36, name: "Lawrence Maina", area: "Nairobi Kimbo", time: "3 months ago", rating: 5, category: "Garage Service", text: "Trusted neighborhood workshop in Nairobi. Genuine Toyota filters and oil every single time." },
-  { id: 37, name: "Millicent Adhiambo", area: "Lavington", time: "3 months ago", rating: 5, category: "Bought Car", text: "Purchased a clean black Harrier Premium. Every button, power boot, and sensor tested before handover." },
-  { id: 38, name: "Nicholas Mutinda", area: "Athi River", time: "4 months ago", rating: 5, category: "Garage Service", text: "Pre-purchase inspection report was thorough with photos under the lift. Worth every shilling." },
-  { id: 39, name: "Veronica Wairimu", area: "Kenyatta Rd", time: "4 months ago", rating: 5, category: "Bought Car", text: "Love how clean and organized MikeMotors[MM] yard is along Nairobi route. Easy access off Thika Superhighway." },
-  { id: 40, name: "Alex Koech", area: "Bomet", time: "4 months ago", rating: 5, category: "Bought Car", text: "Got a locally used Toyota Fielder Hybrid in top mechanical shape. Still averaging 22 km/L daily." },
-  { id: 41, name: "Agnes Nyokabi", area: "Kikuyu", time: "4 months ago", rating: 5, category: "Garage Service", text: "Busy Saturday morning at the garage bays, waited 20 mins, then service was super thorough and well priced." },
-  { id: 42, name: "Benson Barasa", area: "Kitale", time: "4 months ago", rating: 5, category: "Vehicle Transport", text: "Moved our new farm double-cab pickup on carrier up to Kitale safely without adding road mileage." },
-  { id: 43, name: "Irene Gathoni", area: "Ridgeways", time: "4 months ago", rating: 5, category: "Sold Car", text: "Smooth consignment sale for my Vezel. Transparent commission and instant RTGS settlement." },
-  { id: 44, name: "Moses Njoroge", area: "Juja Farm", time: "5 months ago", rating: 5, category: "Garage Service", text: "Upgraded shock absorbers and coil spacers here for rough roads—car handles bumps effortlessly now." },
-  { id: 45, name: "Yvonne Kemunto", area: "Kisii", time: "5 months ago", rating: 5, category: "Bought Car", text: "Honest Kenyan dealership! What they show on screen is the exact clean car standing in Nairobi." },
-  { id: 46, name: "Caleb Mwakio", area: "Voi / Coast", time: "5 months ago", rating: 5, category: "Vehicle Transport", text: "Quick recovery & flatbed service along Mombasa highway corridor. Very dependable dispatch team." },
-  { id: 47, name: "Martha Waithera", area: "Nairobi", time: "5 months ago", rating: 5, category: "Garage Service", text: "Headlight restoration and ceramic polish made my 2015 car look 8 years younger. Great attention to detail." },
-  { id: 48, name: "Edwin Kirui", area: "Narok", time: "5 months ago", rating: 5, category: "Bought Car", text: "Bought a Prado TX-L after comparing prices across town. MikeMotors[MM] gave the cleanest unit and best deal." },
-  { id: 49, name: "Salome Mwikali", area: "Utawala", time: "6 months ago", rating: 5, category: "Garage Service", text: "Smart key programming and ECU diagnostic check sorted fast while I had coffee at the waiting lounge." },
-  { id: 50, name: "Julius Oduor", area: "Runda / Kiambu Rd", time: "6 months ago", rating: 5, category: "Bought Car", text: "Five stars to Moses and the entire MikeMotors[MM] Nairobi crew. Genuine locally used cars backed by a real workshop." }
 ];
